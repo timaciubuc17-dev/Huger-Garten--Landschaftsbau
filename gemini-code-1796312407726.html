@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Huger Garten- und Landschaftsbau – Bretten</title>
+<meta name="description" content="Huger Garten- und Landschaftsbau in 75015 Bretten: Gestaltung, Bau und Pflege von Außenanlagen, 24/7 erreichbar. Tel. 0179 2119334.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Huger Garten- und Landschaftsbau – Bretten">
+<meta property="og:description" content="Ihr Garten. Unsere Leidenschaft. Rund um die Uhr. Gestaltung, Bau und Pflege von Außenanlagen in Bretten und Umgebung.">
+<style>
+:root{--bg1:#e8f3ea;--bg2:#cbe4d2;--tx:#0f2a1b;--mu:#3b5846;--ac:#1f8a4c;--ac2:#86d995;--g1:rgba(255,255,255,.68);--g2:rgba(255,255,255,.36);--ed:rgba(255,255,255,.84);--sh:rgba(10,50,25,.16);--bl:22px;--ios-ease:cubic-bezier(.22,1,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#0a1810;--bg2:#12301f;--tx:#e8f5ec;--mu:#a6c3b1;--g1:rgba(45,80,58,.52);--g2:rgba(25,50,36,.32);--ed:rgba(255,255,255,.18);--sh:rgba(0,0,0,.5)}}
+:root[data-theme="dark"]{--bg1:#0a1810;--bg2:#12301f;--tx:#e8f5ec;--mu:#a6c3b1;--g1:rgba(45,80,58,.52);--g2:rgba(25,50,36,.32);--ed:rgba(255,255,255,.18);--sh:rgba(0,0,0,.5)}
+:root[data-theme="light"]{--bg1:#e8f3ea;--bg2:#cbe4d2;--tx:#0f2a1b;--mu:#3b5846;--ac:#1f8a4c;--ac2:#86d995;--g1:rgba(255,255,255,.68);--g2:rgba(255,255,255,.36);--ed:rgba(255,255,255,.84);--sh:rgba(10,50,25,.16)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{overflow-x:hidden;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 96px)}
+body{margin:0;background:var(--bg1);color:var(--tx);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:120;background:var(--bg1);pointer-events:none}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.015em}
+h1{font-size:clamp(2.1rem,7.5vw,4.2rem)}h2{font-size:clamp(1.6rem,4.5vw,2.4rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em;color:var(--mu)}a{color:var(--ac)}
+section{max-width:1120px;margin:0 auto;padding:clamp(40px,8vw,88px) clamp(14px,4vw,28px) 0}
+button,a,input,select,textarea{font:inherit;color:inherit;touch-action:manipulation}
+
+/* Первоначальный WebGL Liquid-Glass экран входа + светлые/тёмные пресеты шейдера */
+.intro{position:fixed;inset:0;z-index:130;display:flex;align-items:center;justify-content:center;padding:max(18px,env(safe-area-inset-top,0px)) 16px max(18px,env(safe-area-inset-bottom,0px));background:#f4f8f5;overflow:hidden;opacity:1;visibility:visible;transition:opacity .52s var(--ios-ease),visibility .52s var(--ios-ease)}
+.intro.dark-intro{background:#06110b}
+.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;transition:transform .68s var(--ios-ease),filter .68s var(--ios-ease)}
+.intro.hide #gl{transform:scale(1.1);filter:blur(10px)}
+
+/* Мягкое жёлтое (#FFF991) и индиго (#6366f1) свечение под светлую тему */
+.intro-glow-yellow{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle at 26% 24%,rgba(255,249,145,.72) 0%,transparent 65%);opacity:.72;mix-blend-mode:multiply}
+.intro-glow-indigo{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle at 72% 68%,rgba(99,102,241,.24) 0%,transparent 70%)}
+.intro.dark-intro .intro-glow-yellow{opacity:.14;mix-blend-mode:screen}
+.intro.dark-intro .intro-glow-indigo{background:radial-gradient(circle at 72% 68%,rgba(99,102,241,.32) 0%,transparent 70%)}
+
+.intro-vig{position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.15),rgba(232,243,234,.55) 82%);pointer-events:none}
+.intro.dark-intro .intro-vig{background:radial-gradient(circle at 50% 45%,rgba(6,17,11,.18),rgba(4,12,8,.72) 78%)}
+
+.intro-frame{position:relative;z-index:2;width:100%;max-width:780px;padding:clamp(28px,6vw,56px) clamp(20px,5vw,48px);border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(255,255,255,.52));-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.9);box-shadow:0 24px 70px rgba(15,42,27,.16),inset 0 1px 0 rgba(255,255,255,.95);text-align:center;color:#0f2a1b;transform:translateY(0) scale(1);transform-origin:50% 45%;transition:transform .62s var(--ios-ease),opacity .44s ease}
+.intro.dark-intro .intro-frame{background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.26);box-shadow:0 24px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.35);color:#f2fbf5}
+.intro.hide .intro-frame{transform:translateY(-22vh) scale(.92);opacity:0}
+
+.intro-top{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px;z-index:135;display:flex;gap:8px;transition:transform .55s var(--ios-ease),opacity .4s ease}
+.intro.hide .intro-top{transform:translateY(-24px);opacity:0;pointer-events:none}
+.intro-title{font-size:clamp(2.1rem,7.2vw,4.5rem);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin:0 0 14px;color:#0f2a1b}
+.intro.dark-intro .intro-title{color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.45)}
+.intro-sub{max-width:54ch;margin:0 auto 24px;font-size:clamp(.95rem,2.4vw,1.15rem);color:#3b5846}
+.intro.dark-intro .intro-sub{color:rgba(232,248,238,.78)}
+.intro-st{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;font-size:.9rem;font-weight:600;color:#15733e}
+.intro.dark-intro .intro-st{color:#6ee79c}
+.intro-st .dot-w{position:relative;display:inline-flex;width:10px;height:10px}
+.intro-st .ping{position:absolute;inset:0;border-radius:50%;background:#22c55e;opacity:.75;animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
+.intro-st .dot{position:relative;width:10px;height:10px;border-radius:50%;background:#16a34a}
+@keyframes ping{75%,100%{transform:scale(2.3);opacity:0}}
+
+.liq-go{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 34px;border-radius:999px;border:1px solid rgba(31,138,76,.35);background:linear-gradient(135deg,#86d995,#1f8a4c);color:#04210f;font-size:1.05rem;font-weight:800;letter-spacing:.01em;cursor:pointer;box-shadow:0 12px 30px rgba(31,138,76,.28),inset 0 1px 0 rgba(255,255,255,.75);transition:transform .35s cubic-bezier(.34,1.8,.5,1),box-shadow .3s,background .3s}
+.intro.dark-intro .liq-go{border:1px solid rgba(255,255,255,.45);background:linear-gradient(135deg,rgba(134,217,149,.36),rgba(31,138,76,.42));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.65)}
+.liq-go::after{content:"";position:absolute;top:0;left:-85%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .7s}
+.liq-go:active{transform:scale(.92)}
+@media(hover:hover){.liq-go:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 18px 38px rgba(31,138,76,.34)}.liq-go:hover::after{left:130%}}
+
+/* Основная часть сайта */
+.site-wrap{opacity:0;transform:scale(.952) translateY(18px);transform-origin:50% 24%;filter:blur(6px);transition:opacity .58s var(--ios-ease),transform .68s var(--ios-ease),filter .58s var(--ios-ease)}
+.site-wrap.ready{opacity:1;transform:scale(1) translateY(0);filter:blur(0)}
+
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:linear-gradient(160deg,var(--bg1),var(--bg2))}
+.bg-glow-yellow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 28%,rgba(255,249,145,.58) 0%,transparent 70%);opacity:.65;mix-blend-mode:multiply}
+.bg-glow-indigo{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 65% 55%,rgba(99,102,241,.18) 0%,transparent 70%)}
+:root[data-theme="dark"] .bg-glow-yellow{opacity:.12;mix-blend-mode:screen}
+.bl{position:absolute;border-radius:50%;filter:blur(50px);will-change:transform}
+.b1{width:55vmax;height:55vmax;left:-15vmax;top:-12vmax;background:radial-gradient(circle,rgba(134,217,149,.55),transparent 70%)}
+.b2{width:50vmax;height:50vmax;right:-15vmax;top:30vh;background:radial-gradient(circle,rgba(255,226,150,.45),transparent 70%)}
+.hl{position:absolute;left:0;bottom:-2px;width:100%;height:40vh;will-change:transform}
+.g{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,var(--g1),var(--g2));-webkit-backdrop-filter:blur(var(--bl)) saturate(1.6);backdrop-filter:blur(var(--bl)) saturate(1.6);border:1px solid var(--ed);border-radius:26px;box-shadow:0 12px 40px var(--sh),inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(255,255,255,.15)}
+.g::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 70% at 10% -10%,rgba(255,255,255,.5),transparent 55%)}
+
+/* Стабильный кастомный курсор поверх всех слоёв */
+.cd,.cr{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;display:none;border-radius:50%;will-change:transform,opacity;opacity:0;transition:opacity .2s ease}
+.hc .cd,.hc .cr{display:block}
+.hc.c-vis .cd,.hc.c-vis .cr{opacity:1}
+.hc,.hc *{cursor:none!important}
+.cd{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--ac);box-shadow:0 0 10px rgba(31,138,76,.45)}
+.cr{width:40px;height:40px;margin:-20px 0 0 -20px;border:1.5px solid var(--ac);background:rgba(134,217,149,.18);transition:opacity .2s ease,width .28s var(--ios-ease),height .28s var(--ios-ease),margin .28s var(--ios-ease),background .28s ease,border-color .28s ease}
+.cr.on{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(99,102,241,.16);border-color:#6366f1}
+
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid var(--ed);background:var(--g1);font-weight:700;text-decoration:none;color:var(--tx);cursor:pointer;box-shadow:0 6px 20px var(--sh);transition:transform .35s cubic-bezier(.34,1.8,.5,1),box-shadow .3s}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:active{transform:scale(.92)}
+.btn.p,.btn[aria-pressed=true]{background:linear-gradient(135deg,var(--ac2),var(--ac));color:#04210f;border-color:transparent}
+.btn.wa{background:linear-gradient(135deg,#4be384,#20b858);color:#03220e;border-color:transparent}
+@media(hover:hover){.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 30px var(--sh)}.btn:hover::after{left:130%}.card:hover{transform:translateY(-6px)}.nl:hover,.lm button:hover,.sl button:hover{background:var(--g1)}}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.hd{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:50;margin:10px auto 0;max-width:1180px;width:calc(100% - 20px);display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;overflow:visible}
+.lg{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;text-align:left;cursor:pointer;margin-right:auto;min-width:0}
+.lgo{width:46px;height:46px;flex:none;border-radius:15px;overflow:hidden;background:linear-gradient(135deg,var(--ac2),var(--ac));display:grid;place-items:center}
+.lgo img,.lgo svg{width:100%;height:100%;object-fit:contain}
+.ln{font-weight:800;font-size:15px;line-height:1.2;color:var(--tx)}
+.nl{background:none;border:0;padding:10px 12px;border-radius:999px;cursor:pointer;font-weight:600;font-size:14px;white-space:nowrap}
+#nv{display:none}
+@media(min-width:1160px){#nv{display:flex}.bu{display:none!important}}
+#nv.open{display:flex;flex-direction:column;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:10px;border-radius:24px;background:var(--bg1);border:1px solid var(--ed);box-shadow:0 14px 36px var(--sh)}
+#nv.open .nl{text-align:left;font-size:16px;min-height:48px}
+.ib{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--ed);background:var(--g2);display:grid;place-items:center;cursor:pointer;font-weight:700;padding:0;transition:transform .3s cubic-bezier(.34,1.8,.5,1)}
+.ib:active{transform:scale(.88)}
+.lw{position:relative}.lm{display:none;position:absolute;right:0;top:calc(100% + 8px);min-width:185px;max-height:70vh;overflow:auto;padding:6px;border-radius:18px;background:var(--bg1);border:1px solid var(--ed);box-shadow:0 12px 30px var(--sh);z-index:60}.lm.o{display:block}.lm button{display:block;width:100%;text-align:left;min-height:42px;border-radius:12px}
+.hero{min-height:min(78vh,720px);display:grid;align-items:center;padding-top:30px}
+.hc2{padding:clamp(24px,5vw,60px);max-width:860px}
+.bd{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:var(--g2);border:1px solid var(--ed);font-weight:700;font-size:14px;margin-bottom:18px}
+.bd i{width:9px;height:9px;border-radius:50%;background:#2ecc71;animation:pl 1.8s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(46,204,113,.7)}100%{box-shadow:0 0 0 12px transparent}}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{padding:22px;transition:transform .4s cubic-bezier(.34,1.5,.5,1)}.card[data-k]{cursor:pointer}.card p{margin:0}
+.ic{font-size:28px;width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:var(--g2);border:1px solid var(--ed);margin-bottom:12px}
+.fl{animation:fl 1.6s}@keyframes fl{30%{box-shadow:0 0 0 4px var(--ac),0 12px 40px var(--sh)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+label{display:grid;gap:6px;font-weight:600;margin-bottom:14px}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:14px;border:1px solid var(--ed);background:var(--g2);font-size:16px}
+input[type=range]{padding:0;accent-color:var(--ac)}
+
+.situ{padding:clamp(18px,4vw,32px);margin-bottom:18px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:14px}
+.scard{text-align:left;padding:16px;border-radius:20px;background:var(--g2);border:1px solid var(--ed);cursor:pointer;transition:transform .3s cubic-bezier(.34,1.6,.5,1),border-color .25s,box-shadow .25s;display:grid;gap:6px}
+.scard b{font-size:1rem;line-height:1.25}
+.scard span{font-size:.92rem;color:var(--mu);line-height:1.4}
+.scard.on{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac),0 10px 24px var(--sh)}
+@media(hover:hover){.scard:hover{transform:translateY(-4px)}}
+
+.cp{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;padding:clamp(18px,4vw,36px)}
+.sg{display:flex;gap:8px;flex-wrap:wrap}.sg .btn{flex:1;padding:10px 12px}
+.rs{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:20px;border-radius:20px;background:var(--g2);border:1px solid var(--ed)}
+.pr{font-size:clamp(2.4rem,9vw,3.6rem);font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.rbs{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.fm{padding:clamp(18px,4vw,36px)}#fm{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.w{grid-column:1/-1}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.ck input{width:24px;min-height:24px;flex:none}
+.er{color:#d64533;font-weight:600;min-height:1.5em;margin:0 0 8px}
+.mp{display:grid;grid-template-columns:1fr 1.3fr;color:inherit;text-decoration:none;min-height:300px}.mp div{padding:clamp(20px,4vw,40px);align-self:center}.mp svg{width:100%;height:100%;min-height:220px;display:block}
+footer{max-width:1120px;margin:56px auto 0;padding:24px clamp(14px,4vw,28px) 108px;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;color:var(--mu)}
+.topb{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:80;width:48px;height:48px;font-size:20px;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s cubic-bezier(.34,1.8,.5,1)}
+.topb.o{opacity:1;pointer-events:auto;transform:none}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:80;width:62px;height:62px;font-size:26px;box-shadow:0 10px 30px var(--sh)}
+.cb{position:fixed;right:16px;bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:80;width:min(390px,calc(100vw - 32px));height:min(560px,calc(100dvh - 160px));display:none;flex-direction:column}.cb.o{display:flex;animation:up .4s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes up{from{opacity:0;transform:translateY(22px) scale(.96)}}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;font-weight:800;border-bottom:1px solid var(--ed)}
+#cm{flex:1;overflow:auto;padding:10px 14px;display:flex;flex-direction:column;overscroll-behavior:contain}
+.mg{max-width:86%;padding:10px 14px;border-radius:18px;margin:5px 0;font-size:15px;line-height:1.45}.bo{background:var(--g2);border:1px solid var(--ed)}.us{align-self:flex-end;background:linear-gradient(135deg,var(--ac2),var(--ac));color:#04210f}
+#ch{display:flex;gap:6px;overflow-x:auto;padding:6px 12px}#ch .btn{min-height:40px;padding:6px 14px;font-size:13px;white-space:nowrap;flex:none}
+#cf{display:flex;gap:8px;padding:8px 12px 12px}
+
+.pg{position:fixed;inset:0;z-index:110;display:none;overflow-y:auto;background:linear-gradient(160deg,var(--bg1),var(--bg2));padding:calc(env(safe-area-inset-top,0px) + 18px) clamp(14px,4vw,28px) calc(env(safe-area-inset-bottom,0px) + 48px);overscroll-behavior:contain}
+.pg.o{display:block;animation:pgIn .32s cubic-bezier(.2,.9,.3,1)}
+@keyframes pgIn{from{opacity:0;transform:translateY(16px)}}
+.pgw{max-width:880px;margin:0 auto}
+.pgh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px;padding:10px 14px;border-radius:999px}
+.pgc{padding:clamp(22px,4vw,44px)}
+.pgc h2{margin-bottom:18px}
+.pgc h3{margin-top:20px;margin-bottom:8px;color:var(--tx)}
+.pg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:20px 0}
+.pg-box{padding:18px;border-radius:20px;background:var(--g2);border:1px solid var(--ed)}
+.pg-box small{display:block;color:var(--mu);font-weight:600;margin-bottom:4px}
+.pg-box b,.pg-box a{font-size:1.05rem;word-break:break-word}
+.pg-note{padding:12px 16px;border-radius:16px;background:var(--g2);border:1px dashed var(--ed);font-size:14px;color:var(--mu);margin-top:18px}
+
+.m{position:fixed;inset:0;z-index:100;display:none;align-items:flex-start;justify-content:center;padding:max(12px,env(safe-area-inset-top,0px)) 12px max(12px,env(safe-area-inset-bottom,0px));background:rgba(5,25,12,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.m.o{display:flex}
+.mb{width:min(720px,100%);max-height:100%;overflow:auto;padding:14px;overscroll-behavior:contain;animation:up .4s cubic-bezier(.2,.9,.3,1.2)}
+.sl{margin-top:8px;max-height:60dvh;overflow:auto}.sl button{display:block;width:100%;text-align:left;padding:12px;border:0;background:none;border-radius:14px;cursor:pointer;min-height:48px}.sl small{display:block;color:var(--mu)}
+
+@media(max-width:760px){:root{--bl:12px}.cp,.mp,#fm{grid-template-columns:1fr}.mp svg{min-height:200px;order:-1}}
+@media(max-width:640px){#so .mb{border-radius:0 0 24px 24px;padding-top:calc(14px + env(safe-area-inset-top,0px))}.cb{left:8px;right:8px;width:auto;bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:480px){.bs .btn{flex:1 1 100%}.ib{width:40px;height:40px}.hd{gap:5px}.ln{font-size:13px}.lgo{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.site-wrap{opacity:1;transform:none;filter:none}}
+</style></head>
+<body>
+
+<div class="cd" id="cd" aria-hidden="true"></div>
+<div class="cr" id="cu" aria-hidden="true"></div>
+
+<!-- ПЕРВОНАЧАЛЬНЫЙ ЭКРАН С WEBGL-ШЕЙДЕРАМИ И СВЕТЛЫМ СВЕЧЕНИЕМ -->
+<div class="intro" id="intro" aria-label="Willkommen">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="intro-glow-yellow" aria-hidden="true"></div>
+ <div class="intro-glow-indigo" aria-hidden="true"></div>
+ <div class="intro-vig" aria-hidden="true"></div>
+ <div class="intro-top">
+  <button class="ib" id="itb" aria-label="Theme" title="Theme" style="background:rgba(255,255,255,.75);color:#0f2a1b;border-color:rgba(15,42,27,.16)">🌙</button>
+  <div class="lw">
+   <button class="ib" id="ilb" aria-label="Sprache" style="background:rgba(255,255,255,.75);color:#0f2a1b;border-color:rgba(15,42,27,.16)">DE</button>
+   <div class="lm" id="ilm">
+    <button class="nl" data-l="de">DE – Deutsch</button>
+    <button class="nl" data-l="en">EN – English</button>
+    <button class="nl" data-l="ru">RU – Русский</button>
+    <button class="nl" data-l="uk">UK – Українська</button>
+    <button class="nl" data-l="ro">RO – Română</button>
+    <button class="nl" data-l="fr">FR – Français</button>
+    <button class="nl" data-l="tr">TR – Türkçe</button>
+    <button class="nl" data-l="pl">PL – Polski</button>
+   </div>
+  </div>
+ </div>
+ <div class="intro-frame">
+  <div class="intro-st">
+   <span class="dot-w"><span class="ping"></span><span class="dot"></span></span>
+   <span data-i="inSt">24/7 verfügbar · Bretten &amp; Umgebung</span>
+  </div>
+  <h1 class="intro-title" data-i="inT">Huger Garten- &amp; Landschaftsbau</h1>
+  <p class="intro-sub" data-i="inS">Gestaltung, Bau und Pflege Ihrer Außenanlagen im Liquid-Glass-Stil – direkt zur vollständigen Website wechseln.</p>
+  <button class="liq-go" id="enterBtn" type="button">
+   <span data-i="inBtn">Zur Website</span>
+   <span>→</span>
+  </button>
+ </div>
+</div>
+
+<!-- ОСНОВНАЯ ЧАСТЬ САЙТА -->
+<div class="site-wrap" id="siteWrap">
+<div class="bg" aria-hidden="true">
+ <div class="bg-glow-yellow"></div>
+ <div class="bg-glow-indigo"></div>
+ <div class="bl b1" id="b1"></div>
+ <div class="bl b2" id="b2"></div>
+ <svg class="hl" id="hl" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 200C240 90 480 290 760 190S1200 80 1440 200V400H0Z" fill="#2e8b57" opacity=".22"/><path d="M0 300C300 210 600 360 900 280S1300 230 1440 300V400H0Z" fill="#1f6b3f" opacity=".3"/></svg>
+</div>
+
+<header class="hd g">
+ <button class="lg" id="logoIntroBtn" type="button" aria-label="Huger Garten- und Landschaftsbau">
+  <span class="lgo" id="logo"><svg viewBox="0 0 48 48"><path d="M10 38C10 20 22 10 38 10c0 16-10 28-26 28z" fill="#fff" opacity=".92"/><path d="M12 36L30 18" stroke="#1f8a4c" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+  <span class="ln" data-i="brand">Huger Garten- und Landschaftsbau</span>
+ </button>
+ <nav id="nv">
+  <button class="nl" data-go="leist" data-i="n1"></button>
+  <button class="nl" data-go="rech" data-i="n2"></button>
+  <button class="nl" data-go="sich" data-i="n3"></button>
+  <button class="nl" data-go="ort" data-i="n4"></button>
+  <button class="nl" data-m="kt" data-i="n5"></button>
+  <button class="nl" data-m="im" data-i="n6"></button>
+  <button class="nl" data-m="ds" data-i="n7"></button>
+ </nav>
+ <button class="ib" id="tb" aria-label="Theme" title="Theme">🌓</button>
+ <button class="ib" id="sb" aria-label="Suche"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+ <div class="lw"><button class="ib" id="lb" aria-label="Sprache">DE</button>
+  <div class="lm" id="lm">
+   <button class="nl" data-l="de">DE – Deutsch</button>
+   <button class="nl" data-l="en">EN – English</button>
+   <button class="nl" data-l="ru">RU – Русский</button>
+   <button class="nl" data-l="uk">UK – Українська</button>
+   <button class="nl" data-l="ro">RO – Română</button>
+   <button class="nl" data-l="fr">FR – Français</button>
+   <button class="nl" data-l="tr">TR – Türkçe</button>
+   <button class="nl" data-l="pl">PL – Polski</button>
+  </div>
+ </div>
+ <button class="ib bu" id="bg" aria-label="Menü"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+
+<main id="top">
+<section class="hero"><div class="g hc2 rv" data-s><span class="bd"><i></i><b data-i="bd"></b></span><h1 data-i="h1"></h1><p data-i="hp" style="font-size:1.15rem;max-width:56ch"></p>
+ <div class="bs">
+  <button class="btn p" data-go="anf" data-i="b1"></button>
+  <a class="btn wa" href="https://wa.me/491792119334" target="_blank" rel="noopener">
+   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+   <span data-i="wa">WhatsApp</span>
+  </a>
+  <button class="btn" data-go="rech" data-i="b2"></button>
+ </div></div></section>
+
+<section id="leist"><h2 data-i="s0"></h2><p data-i="s0d"></p><div class="gr" id="sv"></div></section>
+
+<section id="rech">
+ <div class="g situ rv" data-s>
+  <h2 data-i="sm0"></h2>
+  <p data-i="sm0d"></p>
+  <div class="sgrid" id="sg"></div>
+ </div>
+ <div class="g cp rv" data-s><div><h2 data-i="c0"></h2>
+  <label><span data-i="c1"></span><select id="cs"></select></label>
+  <label><span><span data-i="c2"></span>: <b id="cv"></b></span><input type="range" id="csv" min="5" max="500" step="5" value="50"></label>
+  <div><b data-i="c3"></b><div class="sg" id="cq" style="margin-top:6px"></div></div></div>
+  <div class="rs">
+   <small data-i="c4"></small>
+   <div class="pr" id="pr">0 €</div>
+   <small data-i="c5"></small>
+   <div class="rbs">
+    <button class="btn p" id="ca" data-i="c6"></button>
+    <a class="btn wa" id="cwa" target="_blank" rel="noopener">💬 <span data-i="cwa"></span></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="sich"><h2 data-i="f0"></h2><p data-i="f0d"></p><div class="gr" id="fg"></div></section>
+
+<section id="anf"><div class="g fm rv" data-s><h2 data-i="a0"></h2><p data-i="a0d"></p>
+ <form id="fm" novalidate>
+  <label><span data-i="a1"></span><input id="fn" autocomplete="name"></label>
+  <label><span data-i="a2"></span><input id="fe" type="email" autocomplete="email" inputmode="email"></label>
+  <label class="w"><span data-i="a3"></span><input id="ft" type="tel" autocomplete="tel"></label>
+  <label class="w"><span data-i="a4"></span><textarea id="fx" rows="5"></textarea></label>
+  <label class="ck w"><input type="checkbox" id="fc"><span data-i="a5"></span></label>
+  <p class="er w" id="er" role="alert"></p>
+  <div class="w"><button class="btn p" data-i="a6"></button></div>
+ </form>
+ <div id="ok" hidden><h3 data-i="ok0"></h3><p data-i="ok1"></p><a class="btn p" href="tel:+491792119334">📞 0179 2119334</a></div></div></section>
+
+<section id="ort"><a class="g mp rv" data-s target="_blank" rel="noopener" href="https://www.google.com/maps/place/Huger+Garten-+und+Landschaftsbau/@49.0297308,8.7105624,19.89z/data=!4m16!1m9!3m8!1s0x9676ae3a11d24f9:0x64a888575dc44d36!2sHuger+Garten-+und+Landschaftsbau!8m2!3d49.0296387!4d8.7107316!9m1!1b1!16s%2Fg%2F11x_z8r2qj!3m5!1s0x9676ae3a11d24f9:0x64a888575dc44d36!8m2!3d49.0296387!4d8.7107316!16s%2Fg%2F11x_z8r2qj?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D">
+ <div><h2 data-i="m0"></h2><p><b>Huger Garten- und Landschaftsbau</b><br>Wannenweg 1<br>75015 Bretten</p><p>🕒 <b data-i="m1"></b> · 24/7</p><span class="btn p" data-i="m2"></span></div>
+ <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="400" fill="#dcebdd"/><path d="M0 360C200 335 400 395 600 340" stroke="#a9d3ee" stroke-width="24" fill="none"/><path d="M0 300C150 250 250 330 600 240M200 0L260 400M0 110L600 170M430 0L380 400" stroke="#fff" stroke-width="14" fill="none"/><g transform="translate(300 175)"><circle r="30" fill="#e53935" opacity=".2"><animate attributeName="r" values="16;42;16" dur="2.4s" repeatCount="indefinite"/></circle><path d="M0 22C-18 0 -16 -26 0 -26S18 0 0 22Z" fill="#e53935"/><circle cy="-12" r="5" fill="#fff"/></g></svg></a></section>
+</main>
+
+<footer><span>© 2026 Huger Garten- und Landschaftsbau · Wannenweg 1, 75015 Bretten</span>
+ <span><a href="tel:+491792119334">0179 2119334</a> · <a href="mailto:info@huger-galabau.de">info@huger-galabau.de</a></span>
+ <span><button class="nl" data-m="kt" data-i="n5"></button><button class="nl" data-m="im" data-i="n6"></button><button class="nl" data-m="ds" data-i="n7"></button></span></footer>
+</div>
+
+<button class="ib topb g" id="topb" aria-label="Nach oben">↑</button>
+<button class="ib fab g" id="fab" aria-label="KI-Assistent">💬</button>
+<div class="g cb" id="cb"><div class="ch"><span>🤖 <span data-i="ch0"></span></span><button class="ib" id="cx" aria-label="Schließen">✕</button></div><div id="cm"></div><div id="ch"></div>
+ <form id="cf"><input id="ci" data-p="ch1" autocomplete="off"><button class="btn p" aria-label="Senden">➤</button></form></div>
+
+<div class="pg" id="md" role="dialog" aria-modal="true">
+ <div class="pgw">
+  <div class="g pgh">
+   <span class="ln">Huger Garten- und Landschaftsbau</span>
+   <button class="btn" data-c id="pgb">← Zurück</button>
+  </div>
+  <div class="g pgc" id="mb"></div>
+ </div>
+</div>
+
+<div class="m" id="so"><div class="g mb"><div style="display:flex;gap:8px"><input id="si" data-p="sr" type="search" autocomplete="off"><button class="ib" data-c aria-label="Schließen">✕</button></div><div class="sl" id="sl"></div></div></div>
+
+<script>
+const T={
+de:{
+ inSt:'24/7 verfügbar · Bretten & Umgebung',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Gestaltung, Bau und Pflege Ihrer Außenanlagen im Liquid-Glass-Stil – direkt zur vollständigen Website wechseln.',
+ inBtn:'Zur Website',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Leistungen',n2:'Rechner',n3:'Sicherheit',n4:'Standort',n5:'Kontakt',n6:'Impressum',n7:'Datenschutz',
+ bd:'24/7 erreichbar · Immer geöffnet',
+ h1:'Ihr Garten. Unsere Leidenschaft. Rund um die Uhr.',
+ hp:'Gestaltung, Bau und Pflege Ihrer Außenanlagen in Bretten und Umgebung – zuverlässig, sicher und flexibel im Einsatz.',
+ b1:'Anfrage senden',wa:'WhatsApp',b2:'Preis berechnen',
+ s0:'Unsere Leistungen',s0d:'Alles für Ihren Garten – aus einer Hand.',
+ s1:'Gartenpflege',s1d:'Rasen, Hecken, Laub und regelmäßige Pflege.',
+ s2:'Rasen & Bepflanzung',s2d:'Neuanlage, Beete, Stauden und Sträucher.',
+ s3:'Pflaster & Terrassen',s3d:'Wege, Einfahrten und Terrassen mit festem Unterbau.',
+ s4:'Zäune & Sichtschutz',s4d:'Montage von Zäunen, Toren und Sichtschutz.',
+ s5:'Baum- & Heckenschnitt',s5d:'Fachgerechter Rückschnitt und Entsorgung.',
+ s6:'Gartenneugestaltung',s6d:'Planung und Umsetzung Ihres Traumgartens.',
+ sm0:'Schnelle Leistungsauswahl nach Aufgabe',sm0d:'Wählen Sie Ihre Situation – wir stellen Service und Richtwert direkt für Sie ein.',
+ sm1t:'Wasser am Haus nach Regen',sm1d:'Ich möchte, dass kein Wasser nach Regen am Haus steht.',
+ sm2t:'Sichtschutz ohne Betonmauer',sm2d:'Ich möchte mich vor Blicken schützen, aber keinen klobigen Betonzaun.',
+ sm3t:'Ungepflegter oder verwilderter Garten',sm3d:'Der Garten braucht einen klaren Neustart und saubere Gestaltung.',
+ sm4t:'Laufende Pflege ohne Aufwand',sm4d:'Rasen, Hecken und Schnitt sollen regelmäßig und zuverlässig laufen.',
+ c0:'Preisrechner',c1:'Leistung',c2:'Umfang',c3:'Ausführung',q1:'Basis',q2:'Standard',q3:'Premium',
+ c4:'Geschätzter Preis',c5:'Unverbindlicher Richtwert – das verbindliche Angebot folgt nach Besichtigung.',c6:'In Anfrage übernehmen',cwa:'Berechnung per WhatsApp senden',
+ f0:'Sicherheit',f0d:'Sauber, vorausschauend und transparent – für Mensch, Eigentum und Umgebung.',
+ f1:'Arbeitssicherheit',f1d:'Schutzausrüstung und geprüfte Geräte bei jedem Einsatz.',
+ f2:'Sichere Ausführung',f2d:'Absicherung der Baustelle und Prüfung vor Grabungen.',
+ f3:'Schutz von Eigentum',f3d:'Sorgfalt für Haus, Pflanzen, Nachbarn und Umwelt.',
+ f4:'Transparente Abläufe',f4d:'Klare Absprachen, feste Ansprechperson, ehrliche Angebote.',
+ a0:'Anfrage senden',a0d:'Beschreiben Sie Ihr Anliegen – wir melden uns schnellstmöglich.',
+ a1:'Name',a2:'E-Mail',a3:'Telefon (optional)',a4:'Ihr Anliegen',
+ a5:'Ich stimme der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage zu (siehe Datenschutz).',a6:'Anfrage absenden',
+ e1:'Bitte geben Sie Ihren Namen ein.',e2:'Bitte geben Sie eine gültige E-Mail-Adresse ein.',e3:'Bitte beschreiben Sie Ihr Anliegen.',e4:'Bitte stimmen Sie der Datenverarbeitung zu.',
+ ok0:'Vielen Dank!',ok1:'Ihre Anfrage ist vorbereitet – bitte senden Sie die geöffnete E-Mail ab. Es eilt? Rufen Sie uns jederzeit an.',
+ m0:'Standort',m1:'Immer geöffnet',m2:'Auf Google Maps öffnen',oz:'Öffnungszeiten',
+ sr:'Suchen: Leistungen, Preise, Sicherheit …',sn:'Keine Treffer gefunden.',
+ ch0:'KI-Assistent',ch1:'Nachricht schreiben …',bk:'Zurück',ct1:'Telefon',ct2:'E-Mail',ct3:'Adresse',
+ thLight:'Helles Design',thDark:'Dunkles Design',toTop:'Nach oben',
+ hi:'Hallo! Ich bin der KI-Assistent von Huger Garten- und Landschaftsbau. Fragen Sie mich gern zu Preisen, Leistungen, Entsorgung, Terminen, Standort oder Sicherheit!',
+ a_greet:'Hallo! Schön, dass Sie da sind. Wobei darf ich Ihnen rund um Ihren Garten helfen?',
+ a_svc:'Wir übernehmen: 1) Gartenpflege, 2) Rasen & Bepflanzung, 3) Pflaster & Terrassen, 4) Zäune & Sichtschutz, 5) Baum- & Heckenschnitt sowie 6) komplette Gartenneugestaltung – inklusive Entsorgung.',
+ a_price:'Richtwerte starten z. B. ab ca. 4 €/m² für Gartenpflege, ab 9 €/m für Heckenschnitt, ab 12 €/m² für Rasen & Bepflanzung, ab 55 €/m für Zäune und ab 65 €/m² für Pflaster & Terrassen. Nutzen Sie den Preisrechner oben!',
+ a_time:'Wir sind 24/7 erreichbar und vergeben Termine sehr flexibel – oft ist eine Besichtigung vor Ort in Bretten und Umgebung schon innerhalb weniger Tage möglich.',
+ a_safe:'Sicherheit hat höchste Priorität: geprüfte Profi-Geräte, Schutzausrüstung, abgesicherte Baustellen, Leitungsprüfung vor Grabungen und voller Schutz Ihres Eigentums.',
+ a_disp:'Ja, Grünschnitt, Äste und Aushub/Material entsorgen wir auf Wunsch sauber und fachgerecht mit.',
+ a_pay:'Sie erhalten nach Besichtigung ein transparentes, nachvollziehbares Angebot – Details zur Abrechnung klären wir offen und direkt mit Ihnen.',
+ a_loc:'Unser Standort ist Wannenweg 1, 75015 Bretten ({G}). Wir arbeiten in Bretten und der gesamten Region.',
+ a_open:'Wir sind immer geöffnet – 24/7 telefonisch, per E-Mail oder direkt über WhatsApp erreichbar.',
+ a_ct:'Sie erreichen uns direkt per {W}, telefonisch unter {T} oder per E-Mail an {M}.',
+ a_def:'Dazu berät Sie unser Team gern persönlich! Schreiben Sie direkt über {W}, rufen Sie an ({T}) oder fragen Sie mich nach Leistungen, Richtpreisen, Terminen, Entsorgung, Sicherheit oder Standort.'
+},
+en:{
+ inSt:'Available 24/7 · Bretten & area',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Design, construction and care of outdoor spaces in a light Liquid Glass style – enter the website.',
+ inBtn:'Enter Website',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Services',n2:'Calculator',n3:'Safety',n4:'Location',n5:'Contact',n6:'Legal notice',n7:'Privacy',
+ bd:'Available 24/7 · Always open',
+ h1:'Your garden. Our passion. Around the clock.',
+ hp:'Design, construction and care of outdoor spaces in Bretten and the surrounding area – reliable, safe and flexible.',
+ b1:'Send request',wa:'WhatsApp',b2:'Calculate price',
+ s0:'Our services',s0d:'Everything for your garden – from a single source.',
+ s1:'Garden care',s1d:'Lawn, hedges, leaves and regular upkeep.',
+ s2:'Lawn & planting',s2d:'New lawns, beds, perennials and shrubs.',
+ s3:'Paving & terraces',s3d:'Paths, driveways and terraces on a solid base.',
+ s4:'Fences & privacy screens',s4d:'Installation of fences, gates and screens.',
+ s5:'Tree & hedge trimming',s5d:'Professional pruning and disposal.',
+ s6:'Garden redesign',s6d:'Planning and building your dream garden.',
+ sm0:'Quick service match by task',sm0d:'Pick your situation – we will prefill the service and guide price for you.',
+ sm1t:'Water pooling by the house',sm1d:'I want rainwater to drain away cleanly instead of pooling by the house.',
+ sm2t:'Privacy without a concrete wall',sm2d:'I want privacy from neighbours without a bulky concrete fence.',
+ sm3t:'Overgrown or tired garden',sm3d:'The garden needs a fresh start and clean landscaping.',
+ sm4t:'Ongoing care with zero hassle',sm4d:'Lawn, hedges and trimming handled reliably on schedule.',
+ c0:'Price calculator',c1:'Service',c2:'Scope',c3:'Finish',q1:'Basic',q2:'Standard',q3:'Premium',
+ c4:'Estimated price',c5:'Non-binding guide price – a binding quote follows after a site visit.',c6:'Add to request',cwa:'Send estimate via WhatsApp',
+ f0:'Safety',f0d:'Clean, careful and transparent – for people, property and surroundings.',
+ f1:'Occupational safety',f1d:'Protective gear and inspected equipment on every job.',
+ f2:'Safe execution',f2d:'Secured work areas and checks before digging.',
+ f3:'Protecting property',f3d:'Care for your home, plants, neighbours and nature.',
+ f4:'Transparent process',f4d:'Clear agreements, one contact person, honest quotes.',
+ a0:'Send a request',a0d:'Describe your request – we will get back to you as soon as possible.',
+ a1:'Name',a2:'Email',a3:'Phone (optional)',a4:'Your request',
+ a5:'I agree to my details being processed to handle this request (see Privacy).',a6:'Submit request',
+ e1:'Please enter your name.',e2:'Please enter a valid email address.',e3:'Please describe your request.',e4:'Please agree to the data processing.',
+ ok0:'Thank you!',ok1:'Your request is ready – please send the email that just opened. In a hurry? Call us any time.',
+ m0:'Location',m1:'Always open',m2:'Open in Google Maps',oz:'Opening hours',
+ sr:'Search: services, prices, safety …',sn:'No results found.',
+ ch0:'AI assistant',ch1:'Write a message …',bk:'Back',ct1:'Phone',ct2:'Email',ct3:'Address',
+ thLight:'Light theme',thDark:'Dark theme',toTop:'Back to top',
+ hi:'Hello! I’m the AI assistant of Huger Garten- und Landschaftsbau. Ask me about prices, services, disposal, appointments, location or safety!',
+ a_greet:'Hello! Great to have you here. How can I help with your garden project?',
+ a_svc:'We offer: 1) Garden care, 2) Lawn & planting, 3) Paving & terraces, 4) Fences & privacy screens, 5) Tree & hedge trimming, and 6) Complete garden redesign – including disposal.',
+ a_price:'Guide prices start around €4/m² for garden care, €9/m for hedge trimming, €12/m² for lawn & planting, €55/m for fences, and €65/m² for paving & terraces. Try the calculator above!',
+ a_time:'We are reachable 24/7 and arrange appointments very flexibly – an on-site visit in Bretten and nearby areas is often possible within a few days.',
+ a_safe:'Safety comes first: inspected equipment, protective gear, secured sites, utility checks before digging, and full care for your property.',
+ a_disp:'Yes, we can handle green waste, branches and excavation disposal cleanly and properly upon request.',
+ a_pay:'After a site visit you receive a clear, transparent quote – billing details are discussed directly and openly with you.',
+ a_loc:'We are located at Wannenweg 1, 75015 Bretten ({G}) and serve Bretten and the surrounding region.',
+ a_open:'We are always open – reachable 24/7 by phone, email or directly on WhatsApp.',
+ a_ct:'Reach us directly via {W}, call {T} or email {M}.',
+ a_def:'Our team will gladly advise you personally! Message us on {W}, call {T}, or ask me about services, guide prices, disposal, appointments, safety or location.'
+},
+ru:{
+ inSt:'На связи 24/7 · Бреттен и округ',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Дизайн, благоустройство и уход за участками в светлом стиле Liquid Glass — перейдите на сайт.',
+ inBtn:'Перейти на сайт',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Услуги',n2:'Калькулятор',n3:'Безопасность',n4:'Адрес',n5:'Контакты',n6:'Импрессум',n7:'Конфиденциальность',
+ bd:'На связи 24/7 · Всегда открыто',
+ h1:'Ваш сад. Наша страсть. Круглосуточно.',
+ hp:'Дизайн, строительство и уход за участками в Бреттене и окрестностях – надёжно, безопасно и гибко.',
+ b1:'Отправить заявку',wa:'WhatsApp',b2:'Рассчитать цену',
+ s0:'Наши услуги',s0d:'Всё для вашего сада – в одном месте.',
+ s1:'Уход за садом',s1d:'Газон, изгороди, листва, регулярный уход.',
+ s2:'Газон и посадки',s2d:'Новые газоны, клумбы, кусты, многолетники.',
+ s3:'Мощение и террасы',s3d:'Дорожки, подъезды и террасы на прочном основании.',
+ s4:'Заборы и экраны',s4d:'Монтаж заборов, ворот и защитных экранов.',
+ s5:'Обрезка деревьев и изгородей',s5d:'Профессиональная обрезка и вывоз.',
+ s6:'Новый дизайн сада',s6d:'Проект и воплощение сада вашей мечты.',
+ sm0:'Быстрый подбор услуги по задаче',sm0d:'Выберите вашу ситуацию – мы сразу подставим услугу, объём и ориентир в калькулятор.',
+ sm1t:'Вода у дома после дождя',sm1d:'Хочу, чтобы вода после дождя не стояла у дома и уходила правильно.',
+ sm2t:'Защита от соседей без бетона',sm2d:'Хочу закрыться от посторонних взглядов, но без глухого бетонного забора.',
+ sm3t:'Заросший или уставший участок',sm3d:'Участку нужен порядок, обновление и аккуратный дизайн.',
+ sm4t:'Регулярный уход без хлопот',sm4d:'Хочу, чтобы газон, изгороди и обрезка были в порядке по графику.',
+ c0:'Калькулятор цены',c1:'Услуга',c2:'Объём',c3:'Исполнение',q1:'Базовое',q2:'Стандарт',q3:'Премиум',
+ c4:'Ориентировочная цена',c5:'Ориентир без обязательств – точное предложение после осмотра.',c6:'Добавить в заявку',cwa:'Отправить расчёт в WhatsApp',
+ f0:'Безопасность',f0d:'Чисто, продуманно и прозрачно – для людей, имущества и окружающей среды.',
+ f1:'Охрана труда',f1d:'Защитное снаряжение и проверенная техника.',
+ f2:'Безопасное выполнение',f2d:'Ограждение участка и проверка перед земляными работами.',
+ f3:'Защита имущества',f3d:'Бережное отношение к дому, растениям и соседям.',
+ f4:'Прозрачный процесс',f4d:'Чёткие договорённости и честные предложения.',
+ a0:'Отправить заявку',a0d:'Опишите задачу – мы ответим как можно скорее.',
+ a1:'Имя',a2:'Эл. почта',a3:'Телефон (необязательно)',a4:'Ваша задача',
+ a5:'Я согласен на обработку данных для рассмотрения заявки (см. Конфиденциальность).',a6:'Отправить',
+ e1:'Введите имя.',e2:'Введите корректный адрес эл. почты.',e3:'Опишите вашу задачу.',e4:'Подтвердите согласие на обработку данных.',
+ ok0:'Спасибо!',ok1:'Заявка готова – отправьте открывшееся письмо. Срочно? Позвоните нам в любое время.',
+ m0:'Адрес',m1:'Всегда открыто',m2:'Открыть в Google Maps',oz:'Часы работы',
+ sr:'Поиск: услуги, цены, безопасность …',sn:'Ничего не найдено.',
+ ch0:'ИИ-ассистент',ch1:'Напишите сообщение …',bk:'Назад',ct1:'Телефон',ct2:'Эл. почта',ct3:'Адрес',
+ thLight:'Светлая тема',thDark:'Тёмная тема',toTop:'Наверх',
+ hi:'Здравствуйте! Я ИИ-ассистент Huger Garten- und Landschaftsbau. Спрашивайте о ценах, услугах, вывозе, сроках, адресе или безопасности!',
+ a_greet:'Здравствуйте! Рады вас видеть. Подскажите, какая работа по саду или участку вас интересует?',
+ a_svc:'Мы выполняем: 1) уход за садом, 2) газоны и посадки, 3) мощение и террасы, 4) установку заборов, 5) обрезку деревьев и изгородей, 6) ландшафтный дизайн под ключ с вывозом.',
+ a_price:'Ориентиры: уход за садом от 4 €/м², обрезка изгороди от 9 €/м, газон и посадки от 12 €/м², заборы от 55 €/м, мощение и террасы от 65 €/м². Точный расчёт под вашу площадь сделает калькулятор выше!',
+ a_time:'Мы на связи 24/7 и подстраиваемся под ваш график — выезд на осмотр в Бреттене и окрестностях обычно возможен в ближайшие дни.',
+ a_safe:'Безопасность прежде всего: проверенная техника, защитная экипировка, ограждение рабочей зоны, проверка коммуникаций перед копкой и бережное отношение к вашему дому.',
+ a_disp:'Да, по запросу аккуратно организуем вывоз веток, зелёных остатков и грунта.',
+ a_pay:'После осмотра вы получаете понятное предложение с прозрачными условиями — детали расчёта обсуждаем напрямую.',
+ a_loc:'Наш адрес: Wannenweg 1, 75015 Bretten ({G}). Работаем по Бреттену и всему региону.',
+ a_open:'Мы всегда открыты — принимаем обращения 24/7 по телефону, почте или в WhatsApp.',
+ a_ct:'Напишите нам напрямую в {W}, позвоните {T} или отправьте письмо на {M}.',
+ a_def:'С радостью подскажем лично! Напишите нам в {W}, позвоните {T} или спросите меня про услуги, цены, сроки, вывоз, безопасность и адрес.'
+},
+uk:{
+ inSt:'На зв’язку 24/7 · Бреттен та околиці',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Дизайн, благоустрій і догляд за ділянками у світлому стилі Liquid Glass — перейдіть на сайт.',
+ inBtn:'Перейти на сайт',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Послуги',n2:'Калькулятор',n3:'Безпека',n4:'Адреса',n5:'Контакти',n6:'Імпресум',n7:'Конфіденційність',
+ bd:'На зв’язку 24/7 · Завжди відчинено',
+ h1:'Ваш сад. Наша пристрасть. Цілодобово.',
+ hp:'Дизайн, будівництво та догляд за ділянками у Бреттені та околицях – надійно, безпечно та гнучко.',
+ b1:'Надіслати заявку',wa:'WhatsApp',b2:'Розрахувати ціну',
+ s0:'Наші послуги',s0d:'Усе для вашого саду – в одному місці.',
+ s1:'Догляд за садом',s1d:'Газон, живоплоти, листя, регулярний догляд.',
+ s2:'Газон і посадки',s2d:'Нові газони, клумби, кущі та багаторічники.',
+ s3:'Бруківка і тераси',s3d:'Доріжки, під’їзди та тераси на міцній основі.',
+ s4:'Паркани та екрани',s4d:'Монтаж парканів, воріт і захисних екранів.',
+ s5:'Обрізка дерев і живоплотів',s5d:'Професійна обрізка та вивезення.',
+ s6:'Новий дизайн саду',s6d:'Проєкт і втілення саду вашої мрії.',
+ sm0:'Швидкий підбір послуги за задачею',sm0d:'Оберіть вашу ситуацію – ми одразу підставимо послугу, обсяг і орієнтир у калькулятор.',
+ sm1t:'Вода біля будинку після дощу',sm1d:'Хочу, щоб вода після дощу не стояла біля будинку і відводилась правильно.',
+ sm2t:'Захист від сусідів без бетону',sm2d:'Хочу закритися від поглядів, але без масивного бетонного паркану.',
+ sm3t:'Занедбана або заросла ділянка',sm3d:'Ділянці потрібен порядок, оновлення та охайне планування.',
+ sm4t:'Регулярний догляд без клопоту',sm4d:'Газон, живоплоти та обрізка за стабільним графіком.',
+ c0:'Калькулятор ціни',c1:'Послуга',c2:'Обсяг',c3:'Виконання',q1:'Базове',q2:'Стандарт',q3:'Преміум',
+ c4:'Орієнтовна ціна',c5:'Орієнтир без зобов’язань – точна пропозиція після огляду.',c6:'Додати до заявки',cwa:'Надіслати розрахунок у WhatsApp',
+ f0:'Безпека',f0d:'Охайно, продумано та прозоро – для людей, майна та довкілля.',
+ f1:'Охорона праці',f1d:'Захисне спорядження та перевірена техніка.',
+ f2:'Безпечне виконання',f2d:'Огородження ділянки та перевірка перед земляними роботами.',
+ f3:'Захист майна',f3d:'Дбайливе ставлення до будинку, рослин і сусідів.',
+ f4:'Прозорий процес',f4d:'Чіткі домовленості та чесні пропозиції.',
+ a0:'Надіслати заявку',a0d:'Опишіть завдання – ми відповімо якнайшвидше.',
+ a1:'Ім’я',a2:'Ел. пошта',a3:'Телефон (необов’язково)',a4:'Ваше завдання',
+ a5:'Я погоджуюся на обробку даних для розгляду заявки (див. Конфіденційність).',a6:'Надіслати',
+ e1:'Введіть ім’я.',e2:'Введіть коректну адресу ел. пошти.',e3:'Опишіть ваше завдання.',e4:'Підтвердіть згоду на обробку даних.',
+ ok0:'Дякуємо!',ok1:'Заявка готова – надішліть відкритий лист. Терміново? Зателефонуйте нам у будь-який час.',
+ m0:'Адреса',m1:'Завжди відчинено',m2:'Відкрити в Google Maps',oz:'Години роботи',
+ sr:'Пошук: послуги, ціни, безпека …',sn:'Нічого не знайдено.',
+ ch0:'ШІ-асистент',ch1:'Напишіть повідомлення …',bk:'Назад',ct1:'Телефон',ct2:'Ел. пошта',ct3:'Адреса',
+ thLight:'Світла тема',thDark:'Темна тема',toTop:'Нагору',
+ hi:'Вітаю! Я ШІ-асистент Huger Garten- und Landschaftsbau. Запитуйте про ціни, послуги, вивезення, терміни, адресу чи безпеку!',
+ a_greet:'Вітаю! Раді вас бачити. Які роботи в саду чи на ділянці вас цікавлять?',
+ a_svc:'Ми виконуємо: 1) догляд за садом, 2) газони й посадки, 3) укладання бруківки та терас, 4) монтаж парканів, 5) обрізку дерев і живоплотів, 6) ландшафтний дизайн під ключ.',
+ a_price:'Орієнтири: догляд за садом від 4 €/м², обрізка живоплоту від 9 €/м, газон від 12 €/м², паркани від 55 €/м, бруківка й тераси від 65 €/м². Скористайтеся калькулятором вище!',
+ a_time:'Ми на зв’язку 24/7 і працюємо за гнучким графіком — огляд ділянки у Бреттені можливий уже найближчими днями.',
+ a_safe:'Безпека понад усе: захисне спорядження, перевірена техніка, огородження зони робіт і захист вашого майна.',
+ a_disp:'Так, за запитом акуратно організуємо вивезення гілок, зелених решток та ґрунту.',
+ a_pay:'Після огляду ви отримуєте прозору пропозицію — умови оплати обговорюємо безпосередньо з вами.',
+ a_loc:'Наша адреса: Wannenweg 1, 75015 Bretten ({G}). Працюємо у Бреттені та околицях.',
+ a_open:'Ми завжди відчинені — на зв’язку 24/7 телефоном, поштою або у WhatsApp.',
+ a_ct:'Напишіть нам у {W}, зателефонуйте {T} або пишіть на {M}.',
+ a_def:'З радістю підкажемо особисто! Напишіть у {W}, зателефонуйте {T} або запитайте про послуги, ціни, терміни, вивезення, безпеку й адресу.'
+},
+ro:{
+ inSt:'Disponibil 24/7 · Bretten și împrejurimi',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Amenajare, construcție și întreținere în stil Liquid Glass luminos – intră pe site.',
+ inBtn:'Intră pe site',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Servicii',n2:'Calculator',n3:'Siguranță',n4:'Locație',n5:'Contact',n6:'Impressum',n7:'Confidențialitate',
+ bd:'Disponibil 24/7 · Mereu deschis',
+ h1:'Grădina ta. Pasiunea noastră. Non-stop.',
+ hp:'Amenajare, construcție și întreținere spații exterioare în Bretten și împrejurimi – sigur, flexibil și de încredere.',
+ b1:'Trimite cerere',wa:'WhatsApp',b2:'Calculează prețul',
+ s0:'Serviciile noastre',s0d:'Totul pentru grădina ta – dintr-o singură sursă.',
+ s1:'Întreținere grădină',s1d:'Gazon, gard viu, frunze și îngrijire periodică.',
+ s2:'Gazon și plantări',s2d:'Gazon nou, straturi de flori, arbuști și plante perene.',
+ s3:'Pavaje și terase',s3d:'Alei, căi de acces și terase cu fundație solidă.',
+ s4:'Garduri și paravane',s4d:'Montaj garduri, porți și panouri de intimitate.',
+ s5:'Tăieri arbori și gard viu',s5d:'Tundere profesională și evacuare resturi.',
+ s6:'Reamenajare grădină',s6d:'Proiectarea și realizarea grădinii tale de vis.',
+ sm0:'Potrivire rapidă după situație',sm0d:'Alege situația ta – setăm automat serviciul, suprafața și prețul orientativ.',
+ sm1t:'Apă băltită lângă casă după ploaie',sm1d:'Vreau ca apa de ploaie să se scurgă corect și să nu băltească lângă casă.',
+ sm2t:'Intimitate fără zid de beton',sm2d:'Vreau protecție vizuală fără un gard masiv din beton.',
+ sm3t:'Grădină neîngrijită sau sălbăticită',sm3d:'Curtea are nevoie de ordine, curățare și o amenajare nouă.',
+ sm4t:'Întreținere constantă fără bătaie de cap',sm4d:'Gazon, gard viu și tunderi realizate regulat și la timp.',
+ c0:'Calculator de preț',c1:'Serviciu',c2:'Suprafață / Lungime',c3:'Nivel execuție',q1:'Bază',q2:'Standard',q3:'Premium',
+ c4:'Preț estimativ',c5:'Valoare orientativă – oferta finală se stabilește după vizionare.',c6:'Preia în cerere',cwa:'Trimite calculul pe WhatsApp',
+ f0:'Siguranță',f0d:'Curat, atent și transparent – pentru oameni, proprietate și mediu.',
+ f1:'Securitatea muncii',f1d:'Echipament de protecție și utilaje verificate la fiecare lucrare.',
+ f2:'Execuție sigură',f2d:'Securizarea șantierului și verificări înainte de săpături.',
+ f3:'Protecția proprietății',f3d:'Grijă față de casă, plante, vecini și natură.',
+ f4:'Proces transparent',f4d:'Înțelegeri clare, persoană de contact dedicată, oferte corecte.',
+ a0:'Trimite o cerere',a0d:'Descrie proiectul tău – revenim cât mai curând.',
+ a1:'Nume',a2:'E-mail',a3:'Telefon (opțional)',a4:'Mesajul tău',
+ a5:'Sunt de acord cu prelucrarea datelor pentru soluționarea cererii (vezi Confidențialitate).',a6:'Trimite cererea',
+ e1:'Te rugăm să introduci numele.',e2:'Te rugăm să introduci un e-mail valid.',e3:'Te rugăm să descrii solicitarea.',e4:'Te rugăm să accepți prelucrarea datelor.',
+ ok0:'Mulțumim!',ok1:'Cererea este pregătită – trimite e-mailul deschis. Urgent? Sună-ne oricând.',
+ m0:'Locație',m1:'Mereu deschis',m2:'Deschide în Google Maps',oz:'Program',
+ sr:'Caută: servicii, prețuri, siguranță …',sn:'Niciun rezultat găsit.',
+ ch0:'Asistent AI',ch1:'Scrie un mesaj …',bk:'Înapoi',ct1:'Telefon',ct2:'E-mail',ct3:'Adresă',
+ thLight:'Temă luminoasă',thDark:'Temă întunecată',toTop:'Sus',
+ hi:'Salut! Sunt asistentul AI al Huger Garten- und Landschaftsbau. Întreabă-mă despre prețuri, servicii, evacuare, programări, locație sau siguranță!',
+ a_greet:'Salut! Cu ce te putem ajuta pentru grădina sau curtea ta?',
+ a_svc:'Oferim: 1) întreținere grădină, 2) gazon și plantări, 3) pavaje și terase, 4) garduri, 5) tăieri arbori/gard viu și 6) reamenajare completă.',
+ a_price:'Prețuri orientative: de la 4 €/m² întreținere, 9 €/m gard viu, 12 €/m² gazon, 55 €/m garduri, 65 €/m² pavaje și terase. Folosește calculatorul de mai sus!',
+ a_time:'Suntem disponibili 24/7 și programăm vizionări în Bretten și împrejurimi foarte rapid.',
+ a_safe:'Siguranța are prioritate: echipament de protecție, utilaje verificate, șantier securizat și protejarea proprietății.',
+ a_disp:'Da, la cerere asigurăm evacuarea curată a crengilor, resturilor vegetale și pământului excavat.',
+ a_pay:'După vizionare primești o ofertă clară – detaliile de plată le stabilim direct și transparent.',
+ a_loc:'Ne găsești la Wannenweg 1, 75015 Bretten ({G}). Lucrăm în Bretten și în toată zona.',
+ a_open:'Suntem mereu deschiși – disponibili 24/7 la telefon, e-mail sau WhatsApp.',
+ a_ct:'Scrie-ne direct pe {W}, sună la {T} sau trimite e-mail la {M}.',
+ a_def:'Echipa noastră te ajută cu drag! Scrie pe {W}, sună la {T} sau întreabă-mă despre servicii, prețuri, evacuare, siguranță și locație.'
+},
+fr:{
+ inSt:'Disponible 24h/24 · Bretten & environs',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Création, aménagement et entretien en style Liquid Glass clair – accéder au site.',
+ inBtn:'Accéder au site',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Services',n2:'Calculateur',n3:'Sécurité',n4:'Adresse',n5:'Contact',n6:'Mentions légales',n7:'Confidentialité',
+ bd:'Disponible 24h/24 · Toujours ouvert',
+ h1:'Votre jardin. Notre passion. 24h/24.',
+ hp:'Création, aménagement et entretien de vos espaces extérieurs à Bretten et alentours – fiable, sûr et flexible.',
+ b1:'Envoyer une demande',wa:'WhatsApp',b2:'Calculer le prix',
+ s0:'Nos services',s0d:'Tout pour votre jardin – d’un seul prestataire.',
+ s1:'Entretien de jardin',s1d:'Pelouse, haies, feuilles et entretien régulier.',
+ s2:'Gazon & plantations',s2d:'Création de pelouses, massifs, arbustes et vivaces.',
+ s3:'Pavage & terrasses',s3d:'Allées, entrées et terrasses sur base solide.',
+ s4:'Clôtures & brise-vue',s4d:'Pose de clôtures, portails et écrans.',
+ s5:'Taille d’arbres & haies',s5d:'Taille professionnelle et évacuation des déchets.',
+ s6:'Réaménagement de jardin',s6d:'Conception et réalisation de votre jardin idéal.',
+ sm0:'Choix rapide selon votre besoin',sm0d:'Sélectionnez votre situation – nous pré-remplissons la prestation et l’estimation.',
+ sm1t:'Eau stagnante près de la maison',sm1d:'Je veux que l’eau de pluie s’évacue bien sans stagner près de la maison.',
+ sm2t:'Intimité sans mur en béton',sm2d:'Je veux me protéger des regards sans poser un lourd mur en béton.',
+ sm3t:'Jardin à reprendre ou envahi',sm3d:'Le jardin a besoin d’un nouveau départ et d’un aménagement propre.',
+ sm4t:'Entretien régulier sans contrainte',sm4d:'Pelouse, haies et taille suivis régulièrement et sans souci.',
+ c0:'Calculateur de prix',c1:'Prestation',c2:'Surface / Longueur',c3:'Finition',q1:'Basique',q2:'Standard',q3:'Premium',
+ c4:'Prix estimé',c5:'Estimation indicative – devis définitif après visite sur place.',c6:'Ajouter à la demande',cwa:'Envoyer l’estimation sur WhatsApp',
+ f0:'Sécurité',f0d:'Propre, prévoyant et transparent – pour les personnes, les biens et l’environnement.',
+ f1:'Sécurité au travail',f1d:'Équipements de protection et matériel contrôlé.',
+ f2:'Exécution sécurisée',f2d:'Sécurisation du chantier et vérification avant terrassement.',
+ f3:'Protection des biens',f3d:'Respect de votre maison, des plantes et du voisinage.',
+ f4:'Processus transparent',f4d:'Accords clairs, interlocuteur unique et devis honnêtes.',
+ a0:'Envoyer une demande',a0d:'Décrivez votre projet – nous vous répondons rapidement.',
+ a1:'Nom',a2:'E-mail',a3:'Téléphone (optionnel)',a4:'Votre demande',
+ a5:'J’accepte le traitement de mes données pour traiter cette demande (voir Confidentialité).',a6:'Envoyer',
+ e1:'Veuillez entrer votre nom.',e2:'Veuillez entrer une adresse e-mail valide.',e3:'Veuillez décrire votre demande.',e4:'Veuillez accepter le traitement des données.',
+ ok0:'Merci !',ok1:'Votre demande est prête – veuillez envoyer l’e-mail ouvert. Urgent ? Appelez-nous à tout moment.',
+ m0:'Adresse',m1:'Toujours ouvert',m2:'Ouvrir dans Google Maps',oz:'Horaires',
+ sr:'Rechercher : services, prix, sécurité …',sn:'Aucun résultat trouvé.',
+ ch0:'Assistant IA',ch1:'Écrire un message …',bk:'Retour',ct1:'Téléphone',ct2:'E-mail',ct3:'Adresse',
+ thLight:'Thème clair',thDark:'Thème sombre',toTop:'Haut de page',
+ hi:'Bonjour ! Je suis l’assistant IA de Huger Garten- und Landschaftsbau. Posez-moi vos questions sur les prix, services, évacuation, rendez-vous ou la sécurité !',
+ a_greet:'Bonjour ! Ravi de vous accueillir. Comment pouvons-nous vous aider pour votre jardin ?',
+ a_svc:'Nous proposons : entretien de jardin, gazon & plantations, pavage & terrasses, clôtures, taille d’arbres/haies et création complète de jardin.',
+ a_price:'Tarifs indicatifs : dès 4 €/m² pour l’entretien, 9 €/m pour les haies, 12 €/m² pour le gazon, 55 €/m pour les clôtures et 65 €/m² pour le pavage. Utilisez le calculateur ci-dessus !',
+ a_time:'Nous sommes joignables 24h/24 et planifions des visites à Bretten et alentours sous quelques jours.',
+ a_safe:'La sécurité avant tout : matériel contrôlé, équipement de protection, chantier sécurisé et respect total de votre propriété.',
+ a_disp:'Oui, sur demande nous assurons l’évacuation propre des branches, déchets verts et déblais.',
+ a_pay:'Après visite sur place, vous recevez un devis clair et détaillé – les modalités sont convenues directement avec vous.',
+ a_loc:'Nous sommes situés au Wannenweg 1, 75015 Bretten ({G}) et intervenons dans toute la région.',
+ a_open:'Nous sommes toujours ouverts – joignables 24h/24 par téléphone, e-mail ou WhatsApp.',
+ a_ct:'Contactez-nous via {W}, au {T} ou par e-mail à {M}.',
+ a_def:'Notre équipe vous conseille volontiers ! Écrivez sur {W}, appelez le {T} ou demandez-moi des infos sur les services, prix, évacuation ou délais.'
+},
+tr:{
+ inSt:'7/24 Ulaşılabilir · Bretten ve çevresi',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Aydınlık Liquid Glass tarzında dış mekan tasarımı ve bakımı – siteye geçin.',
+ inBtn:'Siteye Geç',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Hizmetler',n2:'Hesaplayıcı',n3:'Güvenlik',n4:'Konum',n5:'İletişim',n6:'Künye',n7:'Gizlilik',
+ bd:'7/24 Ulaşılabilir · Her zaman açık',
+ h1:'Bahçeniz. Tutkumuz. Günün her saati.',
+ hp:'Bretten ve çevresinde dış mekan tasarımı, yapımı ve bakımı – güvenilir, emniyetli ve esnek.',
+ b1:'Talep gönder',wa:'WhatsApp',b2:'Fiyat hesapla',
+ s0:'Hizmetlerimiz',s0d:'Bahçeniz için her şey – tek elden.',
+ s1:'Bahçe bakımı',s1d:'Çim, çit, yaprak temizliği ve düzenli bakım.',
+ s2:'Çim & Bitkilendirme',s2d:'Yeni çim alanlar, çiçek tarhları ve çalılar.',
+ s3:'Parke & Teras',s3d:'Sağlam altyapılı yollar, garaj girişleri ve teraslar.',
+ s4:'Çit & Görüş koruması',s4d:'Çit, kapı ve mahremiyet panelleri montajı.',
+ s5:'Ağaç & Çit budama',s5d:'Profesyonel budama ve atık bertarafı.',
+ s6:'Bahçe yeniden tasarımı',s6d:'Hayalinizdeki bahçenin planlanması ve yapımı.',
+ sm0:'İhtiyaca göre hızlı hizmet seçimi',sm0d:'Durumunuzu seçin – hizmeti, alanı ve tahmini fiyatı hemen ayarlayalım.',
+ sm1t:'Yağmur sonrası ev önünde su birikmesi',sm1d:'Yağmur suyunun ev önünde birikmeden düzgün akmasını istiyorum.',
+ sm2t:'Beton duvar olmadan mahremiyet',sm2d:'Kaba bir beton duvar olmadan komşulardan korunmak istiyorum.',
+ sm3t:'Bakımsız veya yabani otlu bahçe',sm3d:'Bahçenin düzenli bir başlangıca ve yeni tasarıma ihtiyacı var.',
+ sm4t:'Zahmetsiz düzenli bakım',sm4d:'Çim, çit ve budama işleri düzenli ve zamanında yapılsın.',
+ c0:'Fiyat hesaplayıcı',c1:'Hizmet',c2:'Alan / Uzunluk',c3:'Kalite',q1:'Temel',q2:'Standart',q3:'Premium',
+ c4:'Tahmini fiyat',c5:'Bağlayıcı olmayan tahmini fiyattır – kesin teklif keşif sonrası verilir.',c6:'Talebe ekle',cwa:'Tahmini WhatsApp’tan gönder',
+ f0:'Güvenlik',f0d:'Temiz, öngörülü ve şeffaf – insanlar, mülkünüz ve çevre için.',
+ f1:'İş güvenliği',f1d:'Her işte koruyucu ekipman ve kontrol edilmiş makineler.',
+ f2:'Güvenli uygulama',f2d:'Şantiye güvenliği ve kazı öncesi hat kontrolü.',
+ f3:'Mülk koruması',f3d:'Evinize, bitkilerinize ve komşularınıza özen.',
+ f4:'Şeffaf süreç',f4d:'Net anlaşmalar, tek muhatap ve dürüst teklifler.',
+ a0:'Talep gönder',a0d:'İsteğinizi yazın – en kısa sürede dönüş yapalım.',
+ a1:'İsim',a2:'E-posta',a3:'Telefon (isteğe bağlı)',a4:'Talebiniz',
+ a5:'Talebimin işlenmesi için verilerimin kullanılmasını kabul ediyorum (bkz. Gizlilik).',a6:'Gönder',
+ e1:'Lütfen adınızı girin.',e2:'Lütfen geçerli bir e-posta adresi girin.',e3:'Lütfen talebinizi açıklayın.',e4:'Lütfen veri işlemeyi onaylayın.',
+ ok0:'Teşekkürler!',ok1:'Talebiniz hazır – açılan e-postayı gönderin. Acil mi? Bizi her zaman arayabilirsiniz.',
+ m0:'Konum',m1:'Her zaman açık',m2:'Google Maps’te aç',oz:'Çalışma saatleri',
+ sr:'Ara: hizmetler, fiyatlar, güvenlik …',sn:'Sonuç bulunamadı.',
+ ch0:'Yapay Zeka Asistanı',ch1:'Mesaj yazın …',bk:'Geri',ct1:'Telefon',ct2:'E-posta',ct3:'Adres',
+ thLight:'Açık tema',thDark:'Koyu tema',toTop:'Yukarı çık',
+ hi:'Merhaba! Huger Garten- und Landschaftsbau yapay zeka asistanıyım. Fiyatlar, hizmetler, atık alımı, randevu, konum veya güvenlik hakkında sorabilirsiniz!',
+ a_greet:'Merhaba! Hoş geldiniz. Bahçeniz için size nasıl yardımcı olabilirim?',
+ a_svc:'Hizmetlerimiz: bahçe bakımı, çim & bitkilendirme, parke & teras, çit montajı, ağaç/çit budama ve komple bahçe tasarımı.',
+ a_price:'Tahmini fiyatlar: bahçe bakımı 4 €/m², çit budama 9 €/m, çim 12 €/m², çit 55 €/m, parke & teras 65 €/m² başlangıç. Yukarıdaki hesaplayıcıyı kullanabilirsiniz!',
+ a_time:'7/24 ulaşılabiliriz ve Bretten çevresinde birkaç gün içinde yerinde keşif yapabiliriz.',
+ a_safe:'Güvenlik önceliğimizdir: koruyucu ekipman, güvenli çalışma alanı ve mülkünüze tam özen.',
+ a_disp:'Evet, talep üzerine budama atıkları, yeşil atıklar ve kazı toprağını düzenli olarak bertaraf ediyoruz.',
+ a_pay:'Keşif sonrası şeffaf bir teklif sunuyoruz; ödeme detaylarını sizinle doğrudan netleştiriyoruz.',
+ a_loc:'Adresimiz: Wannenweg 1, 75015 Bretten ({G}). Bretten ve tüm bölgede hizmet veriyoruz.',
+ a_open:'Her zaman açığız – 7/24 telefon, e-posta veya WhatsApp üzerinden ulaşabilirsiniz.',
+ a_ct:'Bize doğrudan {W}, {T} telefonu veya {M} e-posta adresinden ulaşabilirsiniz.',
+ a_def:'Ekibimiz size memnuniyetle yardımcı olur! {W} üzerinden yazın, {T} numarasını arayın veya hizmetler, fiyatlar ve randevular hakkında sorun.'
+},
+pl:{
+ inSt:'Dostępni 24/7 · Bretten i okolice',
+ inT:'Huger Garten- & Landschaftsbau',
+ inS:'Projektowanie i pielęgnacja ogrodów w jasnym stylu Liquid Glass – przejdź do strony.',
+ inBtn:'Przejdź do strony',
+ brand:'Huger Garten- und Landschaftsbau',
+ n1:'Usługi',n2:'Kalkulator',n3:'Bezpieczeństwo',n4:'Lokalizacja',n5:'Kontakt',n6:'Impressum',n7:'Prywatność',
+ bd:'Dostępni 24/7 · Zawsze otwarte',
+ h1:'Twój ogród. Nasza pasja. Całą dobę.',
+ hp:'Projektowanie, budowa i pielęgnacja terenów zielonych w Bretten i okolicach – solidnie, bezpiecznie i elastycznie.',
+ b1:'Wyślij zapytanie',wa:'WhatsApp',b2:'Oblicz cenę',
+ s0:'Nasze usługi',s0d:'Wszystko dla Twojego ogrodu – z jednej ręki.',
+ s1:'Pielęgnacja ogrodu',s1d:'Trawnik, żywopłoty, liście i regularna opieka.',
+ s2:'Trawniki i nasadzenia',s2d:'Zakładanie trawników, rabaty, krzewy i byliny.',
+ s3:'Bruk i tarasy',s3d:'Ścieżki, podjazdy i tarasy na solidnej podbudowie.',
+ s4:'Ogrodzenia i osłony',s4d:'Montaż ogrodzeń, bram i paneli prywatności.',
+ s5:'Przycinanie drzew i żywopłotów',s5d:'Fachowe cięcie i wywóz gałęzi.',
+ s6:'Nowa aranżacja ogrodu',s6d:'Projekt i realizacja wymarzonego ogrodu.',
+ sm0:'Szybki dobór usługi do sytuacji',sm0d:'Wybierz sytuację – od razu ustawimy usługę, zakres i orientacyjną wycenę.',
+ sm1t:'Woda przy domu po deszczu',sm1d:'Chcę, aby woda po deszczu nie stała przy domu i prawidłowo odpływała.',
+ sm2t:'Prywatność bez betonowego muru',sm2d:'Chcę osłonić się od sąsiadów bez ciężkiego betonowego ogrodzenia.',
+ sm3t:'Zaniedbany lub zarośnięty ogród',sm3d:'Ogród potrzebuje porządku, odświeżenia i nowej aranżacji.',
+ sm4t:'Stała pielęgnacja bez kłopotu',sm4d:'Trawnik, żywopłoty i cięcia prowadzone regularnie i na czas.',
+ c0:'Kalkulator ceny',c1:'Usługa',c2:'Zakres',c3:'Wykonanie',q1:'Podstawowy',q2:'Standard',q3:'Premium',
+ c4:'Szacowana cena',c5:'Orientacyjna wycena – wiążąca oferta po oględzinach.',c6:'Dodaj do zapytania',cwa:'Wyślij wycenę przez WhatsApp',
+ f0:'Bezpieczeństwo',f0d:'Czysto, rozważnie i przejrzyście – dla ludzi, mienia i otoczenia.',
+ f1:'BHP i bezpieczeństwo',f1d:'Odzież ochronna i sprawdzony sprzęt przy każdym zleceniu.',
+ f2:'Bezpieczna realizacja',f2d:'Zabezpieczenie terenu i kontrola przed wykopami.',
+ f3:'Ochrona mienia',f3d:'Dbałość o dom, rośliny, sąsiadów i środowisko.',
+ f4:'Przejrzyste zasady',f4d:'Jasne ustalenia, stały kontakt i uczciwe wyceny.',
+ a0:'Wyślij zapytanie',a0d:'Opisz swoje potrzeby – odezwiemy się najszybciej jak to możliwe.',
+ a1:'Imię i nazwisko',a2:'E-mail',a3:'Telefon (opcjonalnie)',a4:'Twoje zapytanie',
+ a5:'Wyrażam zgodę na przetwarzanie danych w celu obsługi zapytania (patrz Prywatność).',a6:'Wyślij zapytanie',
+ e1:'Podaj swoje imię.',e2:'Podaj poprawny adres e-mail.',e3:'Opisz swoje zapytanie.',e4:'Zaakceptuj zgodę na przetwarzanie danych.',
+ ok0:'Dziękujemy!',ok1:'Zapytanie jest gotowe – wyślij otwartą wiadomość e-mail. Pilne? Zadzwoń w każdej chwili.',
+ m0:'Lokalizacja',m1:'Zawsze otwarte',m2:'Otwórz w Google Maps',oz:'Godziny otwarcia',
+ sr:'Szukaj: usługi, ceny, bezpieczeństwo …',sn:'Nie znaleziono wyników.',
+ ch0:'Asystent AI',ch1:'Napisz wiadomość …',bk:'Wstecz',ct1:'Telefon',ct2:'E-mail',ct3:'Adres',
+ thLight:'Jasny motyw',thDark:'Ciemny motyw',toTop:'Na górę',
+ hi:'Cześć! Jestem asystentem AI firmy Huger Garten- und Landschaftsbau. Zapytaj o ceny, usługi, wywóz, terminy, lokalizację lub bezpieczeństwo!',
+ a_greet:'Cześć! Miło Cię widzieć. W czym możemy pomóc w Twoim ogrodzie?',
+ a_svc:'Oferujemy: pielęgnację ogrodu, trawniki i nasadzenia, bruk i tarasy, ogrodzenia, przycinanie drzew/żywopłotów oraz kompleksowe projektowanie ogrodów.',
+ a_price:'Ceny orientacyjne: pielęgnacja od 4 €/m², żywopłoty od 9 €/m, trawnik od 12 €/m², ogrodzenia od 55 €/m, bruk i tarasy od 65 €/m². Sprawdź kalkulator powyżej!',
+ a_time:'Jesteśmy dostępni 24/7 i elastycznie umawiamy wizyty w Bretten i okolicy – często już w ciągu kilku dni.',
+ a_safe:'Bezpieczeństwo przede wszystkim: sprawdzony sprzęt, odzież ochronna, zabezpieczenie terenu i dbałość o mienie.',
+ a_disp:'Tak, na życzenie zapewniamy sprawny wywóz gałęzi, bioodpadów oraz urobku.',
+ a_pay:'Po oględzinach przygotowujemy przejrzystą wycenę – zasady rozliczenia ustalamy bezpośrednio.',
+ a_loc:'Nasz adres to Wannenweg 1, 75015 Bretten ({G}). Działamy w Bretten i całym regionie.',
+ a_open:'Jesteśmy zawsze otwarci – dostępni 24/7 telefonicznie, mailowo lub przez WhatsApp.',
+ a_ct:'Napisz bezpośrednio na {W}, zadzwoń {T} lub wyślij e-mail na {M}.',
+ a_def:'Chętnie doradzimy osobiście! Napisz na {W}, zadzwoń {T} lub zapytaj mnie o usługi, ceny, wywóz, terminy i lokalizację.'
+}
+};
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S=[['s1',4,'m²','🌿'],['s2',12,'m²','🌱'],['s3',65,'m²','🧱'],['s4',55,'m','🚧'],['s5',9,'m','✂️'],['s6',85,'m²','🏡']];
+const SM=[
+ {id:0,t:'sm1t',d:'sm1d',svc:2,val:80,q:1,ic:'💧'},
+ {id:1,t:'sm2t',d:'sm2d',svc:3,val:40,q:1,ic:'🌿'},
+ {id:2,t:'sm3t',d:'sm3d',svc:5,val:120,q:1,ic:'✨'},
+ {id:3,t:'sm4t',d:'sm4d',svc:0,val:100,q:1,ic:'🗓️'}
+];
+const Q=[1,1.3,1.7],CH={svc:'n1',price:'c0',time:'oz',disp:'s5',safe:'f0',loc:'m0',ct:'n5'};
+const TL='<a href="tel:+491792119334">0179 2119334</a>',ML='<a href="mailto:info@huger-galabau.de">info@huger-galabau.de</a>',WAL='<a href="https://wa.me/491792119334" target="_blank" rel="noopener">WhatsApp</a>',MP='https://www.google.com/maps/place/Huger+Garten-+und+Landschaftsbau/@49.0297308,8.7105624,19.89z/data=!4m16!1m9!3m8!1s0x9676ae3a11d24f9:0x64a888575dc44d36!2sHuger+Garten-+und+Landschaftsbau!8m2!3d49.0296387!4d8.7107316!9m1!1b1!16s%2Fg%2F11x_z8r2qj!3m5!1s0x9676ae3a11d24f9:0x64a888575dc44d36!8m2!3d49.0296387!4d8.7107316!16s%2Fg%2F11x_z8r2qj?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D';
+let L='de',sel=0,qi=1,smSel=null,cur=0,tgt=0,mo=null,raf;
+try{L=localStorage.getItem('hl')||'de'}catch(e){}
+if(!T[L])L='de';
+const t=k=>T[L][k]??T.de[k];
+const locMap={de:'de-DE',en:'en-GB',ru:'ru-RU',uk:'uk-UA',ro:'ro-RO',fr:'fr-FR',tr:'tr-TR',pl:'pl-PL'};
+const fmt=(n,l=L)=>new Intl.NumberFormat(locMap[l]||'de-DE',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
+const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+
+let introDone=false;
+function enterSite(){
+ if(introDone)return;
+ introDone=true;
+ $('#intro').classList.add('hide');
+ $('#siteWrap').classList.add('ready');
+ document.body.classList.remove('lock');
+ scrollTo({top:0,behavior:'instant'});
+}
+function showIntro(){
+ introDone=false;
+ $('#siteWrap').classList.remove('ready');
+ $('#intro').classList.remove('hide');
+ document.body.classList.add('lock');
+}
+document.body.classList.add('lock');
+$('#enterBtn').onclick=enterSite;
+$('#logoIntroBtn').onclick=showIntro;
+
+function curTheme(){
+ const ex=document.documentElement.getAttribute('data-theme');
+ if(ex==='light'||ex==='dark')return ex;
+ return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+}
+function syncIntroChrome(){
+ const isDark=curTheme()==='dark';
+ $('#intro').classList.toggle('dark-intro',isDark);
+ $('#itb').textContent=isDark?'☀️':'🌙';
+ const st=$('#itb');
+ st.style.background=isDark?'rgba(255,255,255,.14)':'rgba(255,255,255,.78)';
+ st.style.color=isDark?'#fff':'#0f2a1b';
+ st.style.borderColor=isDark?'rgba(255,255,255,.28)':'rgba(15,42,27,.16)';
+ const il=$('#ilb');
+ il.style.background=isDark?'rgba(255,255,255,.14)':'rgba(255,255,255,.78)';
+ il.style.color=isDark?'#fff':'#0f2a1b';
+ il.style.borderColor=isDark?'rgba(255,255,255,.28)':'rgba(15,42,27,.16)';
+}
+function setTheme(th){
+ document.documentElement.setAttribute('data-theme',th);
+ try{localStorage.setItem('ht',th)}catch(e){}
+ syncThemeBtn();
+ syncIntroChrome();
+}
+function syncThemeBtn(){
+ const isDark=curTheme()==='dark';
+ $('#tb').textContent=isDark?'☀️':'🌙';
+ const lbl=isDark?t('thLight'):t('thDark');
+ $('#tb').setAttribute('aria-label',lbl);
+ $('#tb').title=lbl;
+}
+try{const st=localStorage.getItem('ht');if(st==='light'||st==='dark')document.documentElement.setAttribute('data-theme',st)}catch(e){}
+$('#tb').onclick=()=>setTheme(curTheme()==='dark'?'light':'dark');
+$('#itb').onclick=()=>setTheme(curTheme()==='dark'?'light':'dark');
+
+/* WebGL шейдер с поддержкой светлой темы и интерактивного отклика на указатель */
+(function initShader(){
+ const canvas=$('#gl');
+ if(!canvas||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const gl=canvas.getContext('webgl',{antialias:false,powerPreference:'low-power'});
+ if(!gl)return;
+ const vs=`attribute vec2 p;void main(){gl_Position=vec4(p,0.0,1.0);}`;
+ const fs=`precision mediump float;
+ uniform float u_t;uniform vec2 u_r;uniform vec2 u_m;uniform float u_light;
+ float wave(vec2 uv,float t){
+  float a=sin(uv.x*3.2+t*0.7)*cos(uv.y*2.6-t*0.5);
+  float b=sin((uv.x+uv.y)*2.1-t*0.4)*0.6;
+  float c=cos(length(uv-u_m)*4.0-t*1.1)*0.25;
+  return a+b+c;
+ }
+ void main(){
+  vec2 st=(gl_FragCoord.xy-0.5*u_r)/max(min(u_r.x,u_r.y),1.0);
+  float v=wave(st,u_t);
+  float v2=wave(st*1.35+vec2(1.7,-1.2),u_t*0.8);
+  vec3 deep=mix(vec3(0.03,0.11,0.07),vec3(0.95,0.98,0.955),u_light);
+  vec3 emerald=mix(vec3(0.10,0.46,0.25),vec3(0.76,0.91,0.80),u_light);
+  vec3 mint=mix(vec3(0.45,0.82,0.54),vec3(0.99,0.98,0.82),u_light);
+  vec3 indigo=mix(vec3(0.39,0.40,0.95),vec3(0.82,0.84,0.99),u_light);
+  float m1=smoothstep(-1.1,1.2,v);
+  float m2=smoothstep(-0.6,1.4,v2);
+  vec3 col=mix(deep,emerald,m1*mix(1.0,0.68,u_light));
+  col=mix(col,mint,m2*mix(0.42,0.55,u_light));
+  col=mix(col,indigo,smoothstep(0.55,1.55,v+v2)*mix(0.24,0.34,u_light));
+  gl_FragColor=vec4(clamp(col,0.0,1.0),1.0);
+ }`;
+ const compile=(type,src)=>{const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);return sh};
+ const prog=gl.createProgram();
+ gl.attachShader(prog,compile(gl.VERTEX_SHADER,vs));
+ gl.attachShader(prog,compile(gl.FRAGMENT_SHADER,fs));
+ gl.linkProgram(prog);
+ gl.useProgram(prog);
+ const buf=gl.createBuffer();
+ gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+ gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+ const loc=gl.getAttribLocation(prog,'p');
+ gl.enableVertexAttribArray(loc);
+ gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+ const uT=gl.getUniformLocation(prog,'u_t'),uR=gl.getUniformLocation(prog,'u_r'),uM=gl.getUniformLocation(prog,'u_m'),uL=gl.getUniformLocation(prog,'u_light');
+ let mx=0,my=0;
+ addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*1.4;my=(.5-e.clientY/innerHeight)*1.4},{passive:true});
+ const resize=()=>{const dpr=Math.min(devicePixelRatio||1,1.35);canvas.width=Math.max(1,innerWidth*dpr);canvas.height=Math.max(1,innerHeight*dpr);gl.viewport(0,0,canvas.width,canvas.height)};
+ resize();addEventListener('resize',resize,{passive:true});
+ const t0=performance.now();
+ (function loop(now){
+  if(!introDone && !document.hidden){
+   gl.uniform1f(uT,(now-t0)*.001);
+   gl.uniform2f(uR,canvas.width,canvas.height);
+   gl.uniform2f(uM,mx,my);
+   gl.uniform1f(uL,curTheme()==='dark'?0.0:1.0);
+   gl.drawArrays(gl.TRIANGLES,0,6);
+  }
+  requestAnimationFrame(loop);
+ })(t0);
+})();
+
+const IM=()=>`<h2>Impressum</h2>
+<div class="pg-grid">
+ <div class="pg-box"><small>Unternehmen</small><b>Huger Garten- und Landschaftsbau</b></div>
+ <div class="pg-box"><small>Anschrift</small><b>Wannenweg 1, 75015 Bretten</b></div>
+ <div class="pg-box"><small>Telefon / WhatsApp</small><a href="tel:+491792119334">0179 2119334</a></div>
+ <div class="pg-box"><small>E-Mail</small><a href="mailto:info@huger-galabau.de">info@huger-galabau.de</a></div>
+</div>
+<h3>Angaben gemäß § 5 DDG</h3>
+<p>Huger Garten- und Landschaftsbau<br>Wannenweg 1<br>75015 Bretten<br>Deutschland</p>
+<h3>Kontakt &amp; Erreichbarkeit</h3>
+<p>Telefon: <a href="tel:+491792119334">0179 2119334</a><br>E-Mail: <a href="mailto:info@huger-galabau.de">info@huger-galabau.de</a><br>Erreichbarkeit: Immer geöffnet / 24/7 nach Absprache</p>
+<h3>Vertretungsberechtigt &amp; Inhaltlich verantwortlich</h3>
+<p>Inhaber / Vertretungsberechtigte Person: [Vor- und Nachname des Inhabers ergänzen]<br>Verantwortlich für journalistisch-redaktionelle Inhalte (§ 18 Abs. 2 MStV): [Vor- und Nachname ergänzen], Wannenweg 1, 75015 Bretten<br>USt-IdNr. / Steuernummer: [falls vorhanden / nach Freischaltung ergänzen]</p>
+<div class="pg-note">Hinweis für die Veröffentlichung: Platzhalter in eckigen Klammern vor dem Livegang mit den finalen Unternehmensdaten ergänzen.</div>`;
+
+const DS=()=>`<h2>Datenschutz</h2>
+<p><b>Verantwortlicher im Sinne der DSGVO:</b> Huger Garten- und Landschaftsbau, Wannenweg 1, 75015 Bretten, Tel. <a href="tel:+491792119334">0179 2119334</a>, E-Mail: <a href="mailto:info@huger-galabau.de">info@huger-galabau.de</a></p>
+<h3>1. Besuch der Website &amp; Server-Protokolle</h3>
+<p>Diese Website verzichtet auf Werbe-Cookies und externe Tracking-Skripte. Gewählte Sprache und Design-Einstellungen (hell/dunkel) werden lokal in Ihrem Browser gespeichert. Beim Aufruf der Seite verarbeitet der Hosting-Anbieter technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs, Browsertyp) zur Auslieferung und Sicherheit der Website (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<h3>2. Kontaktaufnahme, E-Mail &amp; WhatsApp</h3>
+<p>Wenn Sie uns per E-Mail, Telefon oder WhatsApp kontaktieren bzw. das Kontaktformular nutzen, werden Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage und für eventuelle Anschlussfragen verwendet (Art. 6 Abs. 1 lit. b und f DSGVO). Bei der Nutzung von WhatsApp werden Nachrichten über die Infrastruktur von WhatsApp Ireland Limited verarbeitet.</p>
+<h3>3. Google Maps</h3>
+<p>Die Kartenansicht verlinkt direkt auf Google Maps. Eine Übertragung von Daten an Google erfolgt erst, wenn Sie aktiv auf den Link/die Karte klicken.</p>
+<h3>4. Lokaler KI-Assistent &amp; Preisrechner</h3>
+<p>Der Preisrechner und der KI-Assistent arbeiten direkt lokal im Browser. Eingaben im Chat werden nicht dauerhaft gespeichert oder an fremde Werbedienste übertragen.</p>
+<h3>5. Ihre Rechte als betroffene Person</h3>
+<p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15–21 DSGVO) und das Recht zur Beschwerde bei einer Datenschutz-Aufsichtsbehörde (z. B. dem Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg – LfDI).</p>`;
+
+const M={
+ kt:()=>`<h2>${t('n5')}</h2>
+ <div class="pg-grid">
+  <div class="pg-box"><small>${t('ct1')}</small>${TL}</div>
+  <div class="pg-box"><small>${t('ct2')}</small>${ML}</div>
+  <div class="pg-box"><small>${t('ct3')}</small><b>Wannenweg 1, 75015 Bretten</b></div>
+  <div class="pg-box"><small>${t('oz')}</small><b>${t('m1')} (24/7)</b></div>
+ </div>
+ <div class="bs">
+  <a class="btn wa" href="https://wa.me/491792119334" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="btn p" href="tel:+491792119334">📞 0179 2119334</a>
+  <a class="btn" href="mailto:info@huger-galabau.de">✉️ info@huger-galabau.de</a>
+  <a class="btn" href="${MP}" target="_blank" rel="noopener">📍 ${t('m2')}</a>
+ </div>`,
+ im:IM,
+ ds:DS
+};
+
+function openM(n){
+ enterSite();
+ closeAll();
+ mo=n;
+ $('#pgb').textContent='← '+t('bk');
+ $('#mb').innerHTML=M[n]();
+ $('#md').classList.add('o');
+ $('#md').scrollTop=0;
+ document.body.classList.add('lock');
+}
+function closeAll(){
+ mo=null;
+ if(introDone)document.body.classList.remove('lock');
+ ['#md','#so','#lm','#ilm'].forEach(s=>$(s).classList.remove('o'));
+ $('#nv').classList.remove('open');
+}
+const go=id=>{enterSite();closeAll();id==='top'?scrollTo({top:0,behavior:'smooth'}):document.getElementById(id).scrollIntoView({behavior:'smooth'})};
+
+function ap(){document.documentElement.lang=L;
+ $$('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));$$('[data-p]').forEach(e=>e.placeholder=t(e.dataset.p));
+ $('#topb').setAttribute('aria-label',t('toTop'));$('#topb').title=t('toTop');
+ $('#lb').textContent=L.toUpperCase();
+ $('#ilb').textContent=L.toUpperCase();
+ $('#sv').innerHTML=S.map((s,i)=>`<article class="g card rv in" data-s data-k="${i}"><div class="ic">${s[3]}</div><h3>${t(s[0])}</h3><p>${t(s[0]+'d')}</p></article>`).join('');
+ $('#sg').innerHTML=SM.map(m=>`<button type="button" class="scard${smSel===m.id?' on':''}" data-sm="${m.id}"><div class="ic" style="margin-bottom:4px">${m.ic}</div><b>${esc(t(m.t))}</b><span>${esc(t(m.d))}</span></button>`).join('');
+ $('#fg').innerHTML=['🦺','🚧','🏠','📋'].map((c,i)=>`<article class="g card rv in" data-s><div class="ic">${c}</div><h3>${t('f'+(i+1))}</h3><p>${t('f'+(i+1)+'d')}</p></article>`).join('');
+ $('#cs').innerHTML=S.map((s,i)=>`<option value="${i}">${t(s[0])}</option>`).join('');$('#cs').value=sel;
+ $('#cq').innerHTML=Q.map((q,i)=>`<button type="button" class="btn" aria-pressed="${i==qi}" data-q="${i}">${t('q'+(i+1))}</button>`).join('');
+ $('#ch').innerHTML=Object.keys(CH).map(k=>`<button class="btn" data-a="${k}">${t(CH[k])}</button>`).join('');
+ syncThemeBtn();
+ syncIntroChrome();
+ calc();if(mo)openM(mo)}
+
+function tw(to){cancelAnimationFrame(raf);const f=cur,t0=performance.now();const st=n=>{const k=Math.min(1,(n-t0)/650),e=1-Math.pow(1-k,3);cur=Math.round(f+(to-f)*e);$('#pr').textContent=fmt(cur);if(k<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)}
+function updateWaLink(){
+ const s=S[sel],n=+$('#csv').value,qualDe=T.de['q'+(qi+1)],svcDe=T.de[s[0]],priceDe=fmt(tgt,'de');
+ const msg=`Hallo, ich habe ca. ${n} ${s[2]} ${svcDe} (${qualDe}) im Rechner geprüft (ca. ${priceDe}). Bitte um Rückmeldung / Angebot.`;
+ $('#cwa').href='https://wa.me/491792119334?text='+encodeURIComponent(msg);
+}
+function calc(){const s=S[sel],n=+$('#csv').value;$('#cv').textContent=n+' '+s[2];tgt=Math.max(60,Math.round(s[1]*n*Q[qi]/5)*5);tw(tgt);updateWaLink()}
+$('#cs').onchange=e=>{sel=+e.target.value;smSel=null;$$('[data-sm]').forEach(b=>b.classList.remove('on'));calc()};
+$('#csv').oninput=calc;
+$('#ca').onclick=()=>{const s=S[sel];$('#fx').value=`${T.de.c0}: ${T.de[s[0]]}, ${$('#csv').value} ${s[2]}, ${T.de.c3}: ${T.de['q'+(qi+1)]} – ca. ${fmt(tgt,'de')}`;$('#ok').hidden=true;$('#fm').hidden=false;go('anf')};
+
+document.addEventListener('click',e=>{const x=e.target;
+ if(!x.closest('.lw')){$('#lm').classList.remove('o');$('#ilm').classList.remove('o')}
+ if(!x.closest('#nv,#bg'))$('#nv').classList.remove('open');
+ if(x.closest('[data-c]'))return closeAll();
+ const sm=x.closest('[data-sm]');
+ if(sm){
+  const item=SM[+sm.dataset.sm];
+  if(!item)return;
+  smSel=item.id;sel=item.svc;qi=item.q;
+  $('#cs').value=sel;$('#csv').value=item.val;
+  $$('[data-sm]').forEach(b=>b.classList.toggle('on',b===sm));
+  $$('[data-q]').forEach((b,idx)=>b.setAttribute('aria-pressed',idx==qi));
+  calc();
+  $('#fx').value=`${T.de[item.t]} (${T.de[S[sel][0]]}, ${item.val} ${S[sel][2]}, ${T.de['q'+(qi+1)]} – ca. ${fmt(tgt,'de')})`;
+  $('#rech .cp').scrollIntoView({behavior:'smooth',block:'center'});
+  $('#rech .cp').classList.add('fl');setTimeout(()=>$('#rech .cp').classList.remove('fl'),1500);
+  return;
+ }
+ const q=x.closest('[data-q]');if(q){qi=+q.dataset.q;$$('[data-q]').forEach(b=>b.setAttribute('aria-pressed',b===q));return calc()}
+ const k=x.closest('[data-k]');if(k){sel=+k.dataset.k;smSel=null;$$('[data-sm]').forEach(b=>b.classList.remove('on'));$('#cs').value=sel;calc();return go('rech')}
+ const b=x.closest('[data-go],[data-m],[data-l],[data-a]');if(!b)return;
+ if(b.dataset.go)go(b.dataset.go);else if(b.dataset.m)openM(b.dataset.m);else if(b.dataset.a)ask(b.dataset.a,b.textContent);
+ else{L=b.dataset.l;try{localStorage.setItem('hl',L)}catch(e){}$('#lm').classList.remove('o');$('#ilm').classList.remove('o');ap()}});
+$('#lb').onclick=()=>$('#lm').classList.toggle('o');
+$('#ilb').onclick=()=>$('#ilm').classList.toggle('o');
+$('#bg').onclick=()=>$('#nv').classList.toggle('open');
+$('#topb').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('#so').onclick=e=>{if(e.target===e.currentTarget)closeAll()};
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!introDone)enterSite();closeAll();$('#cb').classList.remove('o')}});
+
+let hits=[];
+$('#sb').onclick=()=>{closeAll();$('#so').classList.add('o');$('#si').value='';$('#sl').innerHTML='';$('#si').focus()};
+$('#si').oninput=()=>{const q=$('#si').value.trim().toLowerCase();
+ hits=q.length<2?[]:$$('[data-s]').filter(n=>n.textContent.toLowerCase().includes(q)).slice(0,8);
+ $('#sl').innerHTML=q.length<2?'':hits.length?hits.map((n,i)=>{const x=n.textContent.replace(/\s+/g,' ').trim(),j=x.toLowerCase().indexOf(q),h=n.querySelector('h1,h2,h3');return `<button data-h="${i}">${esc(h?h.textContent:x.slice(0,30))}<small>${esc(x.slice(Math.max(0,j-25),j+70))}</small></button>`}).join(''):`<p style="padding:12px">${t('sn')}</p>`};
+const hit=i=>{const n=hits[i];if(!n)return;closeAll();n.scrollIntoView({behavior:'smooth',block:'center'});n.classList.add('fl');setTimeout(()=>n.classList.remove('fl'),1800)};
+$('#sl').onclick=e=>{const b=e.target.closest('[data-h]');if(b)hit(+b.dataset.h)};
+$('#si').onkeydown=e=>{if(e.key==='Enter')hit(0)};
+
+$('#fm').onsubmit=e=>{e.preventDefault();const n=$('#fn').value.trim(),m=$('#fe').value.trim(),x=$('#fx').value.trim();
+ const r=!n?'e1':!/^\S+@\S+\.\S+$/.test(m)?'e2':!x?'e3':!$('#fc').checked?'e4':'';$('#er').textContent=r?t(r):'';if(r)return;
+ location.href='mailto:info@huger-galabau.de?subject='+encodeURIComponent('Anfrage über die Website')+'&body='+encodeURIComponent(x+'\n\n'+n+'\n'+m+'\n'+$('#ft').value);
+ $('#fm').hidden=true;$('#ok').hidden=false;$('#fm').reset()};
+
+const R=[
+ ['greet',/^(hallo|hi|hey|guten|moin|servus|hello|привет|здравств|добр|вітаю|привіт|salut|bună|bonjour|merhaba|selam|cześć|dzień dobry)\b/i],
+ ['disp',/entsorg|müll|abfall|grünschnitt|äst|aushub|вывоз|мусор|ветк|грунт|вивезенн|гілк|evacuar|deșeur|évacuat|atık|wywóz|gałęz/i],
+ ['pay',/zahl|bezahl|rechnung|angebot|festpreis|оплат|счёт|счет|оплат|plată|factur|paiement|devis|ödeme|fatura|płatnoś|wycen/i],
+ ['price',/preis|kost|€|euro|rechn|quadrat|m2|m²|price|cost|quote|цен|стоим|расч|почем|скольк|цін|вартіст|preț|prix|fiyat|cen/i],
+ ['time',/termin|wann|schnell|dauer|woche|tag|besichtig|appointment|when|fast|сроч|когда|срок|осмотр|термін|program|rendez|randevu|termin/i],
+ ['svc',/leist|service|garten|pflaster|terras|zaun|sichtschutz|rasen|hecke|baum|schnitt|lawn|fence|paving|услуг|сад|газон|брусчат|терас|забор|обрез|послуг|servici|gazon|gard|pelouse|bahçe|çim|ogród|trawnik|bruk/i],
+ ['safe',/sicher|garant|versicher|schutz|safe|insur|безопас|гарант|страх|безпек|siguran|sécur|güven|bezpiecz/i],
+ ['loc',/\bwo\b|adress|standort|bretten|karte|map|region|umgeb|locat|address|where|адрес|где|карт|бреттен|де|adres|locaț|où|nerede|gdzie/i],
+ ['open',/öffn|offen|zeit|open|hour|24|час|открыт|врем|графік|deschis|ouvert|açık|otwart/i],
+ ['ct',/kontakt|tel|mail|anruf|whatsapp|call|phone|контакт|телефон|почт|звон|ватсап|контакт|telefon|apel|téléph|iletişim|kontakt/i]
+];
+const add=(h,c)=>{const d=document.createElement('div');d.className='mg '+c;c==='us'?d.textContent=h:d.innerHTML=h;$('#cm').append(d);$('#cm').scrollTop=1e6};
+const ask=(k,q)=>{add(esc(q),'bo us');setTimeout(()=>add(t('a_'+k).replace('{T}',TL).replace('{M}',ML).replace('{W}',WAL).replace('{G}',`<a href="${MP}" target="_blank" rel="noopener">Google Maps</a>`),'bo'),380)};
+$('#fab').onclick=()=>{enterSite();const o=$('#cb').classList.toggle('o');if(o&&!$('#cm').children.length)add(t('hi'),'bo');if(o&&innerWidth>760)$('#ci').focus()};
+$('#cx').onclick=()=>$('#cb').classList.remove('o');
+$('#cf').onsubmit=e=>{e.preventDefault();const q=$('#ci').value.trim();if(!q)return;$('#ci').value='';ask((R.find(r=>r[1].test(q))||['def'])[0],q)};
+
+let tk=0;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!rm)addEventListener('scroll',()=>{if(tk)return;tk=1;requestAnimationFrame(()=>{const y=scrollY;$('#topb').classList.toggle('o',y>360);$('#b1').style.transform=`translate3d(0,${-y*.12}px,0)`;$('#b2').style.transform=`translate3d(0,${-y*.2}px,0)`;$('#hl').style.transform=`translate3d(0,${y*.05}px,0)`;tk=0})},{passive:true});
+else addEventListener('scroll',()=>$('#topb').classList.toggle('o',scrollY>360),{passive:true});
+
+if(matchMedia('(hover:hover) and (pointer:fine)').matches && !rm){
+ const htmlEl=document.documentElement;
+ const dot=$('#cd'),ring=$('#cu');
+ htmlEl.classList.add('hc');
+ let x=innerWidth*.5,y=innerHeight*.5,rx=x,ry=y,seen=false;
+ const place=(el,px,py)=>{el.style.transform=`translate3d(${px}px,${py}px,0)`};
+ place(dot,x,y);place(ring,rx,ry);
+
+ const showCursor=e=>{
+  if(e.pointerType && e.pointerType!=='mouse')return;
+  x=e.clientX;y=e.clientY;
+  if(!seen){rx=x;ry=y;seen=true;place(ring,rx,ry)}
+  htmlEl.classList.add('c-vis');
+  place(dot,x,y);
+  const hitEl=e.target && e.target.closest ? e.target.closest('a,button,.card,input,select,textarea,label,.scard,.liq-go') : null;
+  ring.classList.toggle('on',!!hitEl);
+ };
+
+ document.addEventListener('pointermove',showCursor,{passive:true});
+ document.addEventListener('pointerdown',showCursor,{passive:true});
+ document.addEventListener('pointerleave',()=>htmlEl.classList.remove('c-vis'));
+ document.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')htmlEl.classList.add('c-vis')});
+
+ (function loopCursor(){
+  rx+=(x-rx)*.18;
+  ry+=(y-ry)*.18;
+  place(ring,rx,ry);
+  requestAnimationFrame(loopCursor);
+ })();
+}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(n=>io.observe(n));
+ap();
+</script>
+</body></html>
